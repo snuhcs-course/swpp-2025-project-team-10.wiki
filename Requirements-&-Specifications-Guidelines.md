@@ -1,15 +1,15 @@
-1. Document Revision History
+# Document Revision History
 
-2. Project Abstract
+# Project Abstract
 
-3. Customer
+# Customer
 
-4. Competitive Landscape
+# Competitive Landscape
 
-5. Functional Requirements
-  5.1 USER STORY
-  5.2 USE CASES
+# Functional Requirements
+  ## USER STORY
+  ## USE CASES
 
-6. Non-functional Requirements
+# Non-functional Requirements
 
 7. User Interface Requirements
