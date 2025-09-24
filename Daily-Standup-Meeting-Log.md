@@ -1,53 +1,21 @@
-## Date: 2025-09-23 (XX:XX - XX:XX)
+## Date: 2025-09-24 (09:50 - 10:00)
 ### 👤 너밍에르뎅
-- ✅ Yesterday: Fixed bug in login API
-- 🔧 Today: Implement password reset feature
-- ⚠ Blockers: Waiting on UI design from Bob
-### 👤 김성민
-- ✅ Yesterday: Created wireframes for settings screen
-- 🔧 Today: Start implementing frontend for settings
-- ⚠ Blockers: None
+- ✅ Yesterday:
+- 🔧 Today: 협업 방식 정하기, 로그인&회원가입 UI skeleton 구현
+- ⚠ Blockers: 백엔드 통신 json 확정
 ### 👤 임수호
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
-### 👤 바트오르식
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
-
-## Date: 2025-09-23 (XX:XX - XX:XX)
-### 👤 너밍에르뎅
-- ✅ Yesterday: Fixed bug in login API
-- 🔧 Today: Implement password reset feature
-- ⚠ Blockers: Waiting on UI design from Bob
+- ✅ Yesterday:
+- 🔧 Today: 협업 방식 정하기, 로그인 UI skeleton 구현
+- ⚠ Blockers: 백엔드 통신 json 확정
 ### 👤 김성민
-- ✅ Yesterday: Created wireframes for settings screen
-- 🔧 Today: Start implementing frontend for settings
-- ⚠ Blockers: None
-### 👤 임수호
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
+- ✅ Yesterday: .
+- 🔧 Today: DOCS 관련 작업 및 login 기능 관련 setup
+- ⚠ Blockers: .
 ### 👤 바트오르식
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
-
-## Date: 2025-09-23 (XX:XX - XX:XX)
-### 👤 너밍에르뎅
-- ✅ Yesterday: Fixed bug in login API
-- 🔧 Today: Implement password reset feature
-- ⚠ Blockers: Waiting on UI design from Bob
-### 👤 김성민
-- ✅ Yesterday: Created wireframes for settings screen
-- 🔧 Today: Start implementing frontend for settings
-- ⚠ Blockers: None
-### 👤 임수호
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
-### 👤 바트오르식
-- ✅ Yesterday: Refactored database schema
-- 🔧 Today: Update backend endpoints to match schema
-- ⚠ Blockers: Merge conflict in DB branch
+- ✅ Yesterday: .
+- 🔧 Today: git setup, define database schema diagram, trying to create authentication endpoints
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday:
+- 🔧 Today: git wiki 구상 및 작성 & user story 구상 & wireframe 정리 
+- ⚠ Blockers: 
