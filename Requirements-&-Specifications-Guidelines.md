@@ -31,12 +31,12 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
 ## Functional Requirements
   ### User Stories
 
-  1.  **Recording Reading History**
-    * **As an** avid reader, **I want to** easily record my reading history and personal notes, **so that** I can keep a digital log of my literary journey and showcase my collection to others.
+1.  **Recording Reading History**
+    * **As a** avid reader, **I want to** easily record my reading history and personal notes, **so that** I can keep a digital log of my literary journey and showcase my collection to others.
     * **User Acceptance Criteria:**
-        * **Given** I am on "My Library" page,
-        * **When** I press the "Add Book" button and search for a title,
-        * **Then** the book is added to my virtual bookshelf with options to add personal notes or a review.
+      * **Given** I am on "My Library" page,
+      * **When** I press the "Add Book" button and search for a title,
+      * **Then** the book is added to my virtual bookshelf with options to add personal notes or a review.
 
 2.  **Requesting a Book Exchange**
     * **As a** community-oriented reader, **I want to** request a book exchange with a nearby user who has a book I want, **so that** I can acquire a new book while connecting with someone from my local community.
@@ -53,7 +53,8 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
         * **Then** I see a "Recommended for You" section populated with book suggestions tailored to my profile.
 
 -----
-**pending (오늘 추가로 두 가지 작성 예정, 최소 5개 user story 필요)**  
+**pending (최소 5개개라서 2가지 더 필요)** 
+ 
 4.  **Finding Nearby Exchange Partners**
     * **As a** user looking for a convenient exchange, **I want to** see potential exchange partners ranked by their proximity to me, **so that** I can arrange an easy and quick in-person book swap.
     * **User Acceptance Criteria:**
