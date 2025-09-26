@@ -1,4 +1,4 @@
-## Date: 2025-09-24 (09:50 - 10:00)
+## Date: 2025-09-24 (08:50 - 09:00)
 ### 👤 너밍에르뎅
 - ✅ Yesterday:
 - 🔧 Today: 협업 방식 정하기, 로그인&회원가입 UI skeleton 구현
@@ -19,3 +19,47 @@
 - ✅ Yesterday:
 - 🔧 Today: git wiki 구상 및 작성 & user story 구상 & wireframe 정리 
 - ⚠ Blockers: 
+
+## Date: 2025-09-25 (10:50 - 11:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday: login ui skeleton 작업
+- 🔧 Today: login ui skeleton
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: login ui skeleton 작업
+- 🔧 Today: 어제 작업 다듬기
+- ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: docs 작업
+- 🔧 Today: login 세션 시작
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: database scheme diagram
+- 🔧 Today: create authentication endpoints
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: git wiki 구상 및 작성 & user story 구상 & wireframe 정리 
+- 🔧 Today: 실습시간 전까지 어제 했던 일 마무리짓기
+- ⚠ Blockers: 
+
+## Date: 2025-09-26 (15:50 - 16:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday: login ui skeleton 작업
+- 🔧 Today: login ui skeleton
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: login ui skeleton 작업
+- 🔧 Today: 어제 작업 다듬기
+- ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: docs 작업
+- 🔧 Today: login 세션 시작
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: database scheme diagram
+- 🔧 Today: create authentication endpoints
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: requirements & specifications 초안 완성
+- 🔧 Today: wireframe 정리
+- ⚠ Blockers: .
