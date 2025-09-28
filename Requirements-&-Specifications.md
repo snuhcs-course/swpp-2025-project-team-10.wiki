@@ -91,6 +91,4 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
 ## User Interface Requirements
 https://www.figma.com/design/zVqssDnjTZyszQJbfSClTT/TEAM10?node-id=0-1&t=ctCP6O4qol6z5Qyg-1
 
-![
-<img width="4637" height="5541" alt="TEAM10" src="https://github.com/user-attachments/assets/33323541-a435-4fe3-b0ac-3e9084dc6761" />
-]
+<img width="2000" height="1800" alt="TEAM10" src="https://github.com/user-attachments/assets/33323541-a435-4fe3-b0ac-3e9084dc6761" />
