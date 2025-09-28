@@ -85,3 +85,25 @@
 - ✅ Yesterday: wireframe 구상 정리
 - 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성
 - ⚠ Blockers: .
+
+## Date: 2025-09-28 (21:50 - 22:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- 🔧 Today: - SignupActivity 구현 및 sign_up.xml 수정 
+⚠ Blockers: .### 
+👤 임수호
+- ✅ Yesterday: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- 🔧 Today: - SigninActivity 구현 
+⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: backend architecture 간단히 구현
+- 🔧 Today: Code formatter bug fix
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- 🔧 Today: .
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- 🔧 Today: figma 세부적인것들 정리 & Design docs 구상
+- ⚠ Blockers: .
