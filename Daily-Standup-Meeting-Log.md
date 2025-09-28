@@ -63,3 +63,25 @@
 - ✅ Yesterday: requirements & specifications 초안 완성
 - 🔧 Today: wireframe 정리
 - ⚠ Blockers: .
+
+## Date: 2025-09-27 (15:50 - 16:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday: login ui skeleton
+- 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: 어제 작업 다듬기
+- 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: login session 구현
+- 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성 & backend architecture 간단히 구현 및 Code formatter bug fix
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: create authentication endpoints
+- 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: wireframe 구상 정리
+- 🔧 Today: 줌 미팅으로 팀원들과 wireframe 초안 완성
+- ⚠ Blockers: .
