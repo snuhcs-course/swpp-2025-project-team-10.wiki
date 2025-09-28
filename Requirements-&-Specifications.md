@@ -89,4 +89,8 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
     * Key data, such as a user's own bookshelf, should be cached to allow for limited functionality even in poor network conditions.
 
 ## User Interface Requirements
-https://www.figma.com/design/zVqssDnjTZyszQJbfSClTT/%EC%A0%9C%EB%AA%A9-%EC%97%86%EC%9D%8C?node-id=0-1&t=k7vSOmd8Mim6C34u-1
+https://www.figma.com/design/zVqssDnjTZyszQJbfSClTT/TEAM10?node-id=0-1&t=ctCP6O4qol6z5Qyg-1
+
+![
+<img width="4637" height="5541" alt="TEAM10" src="https://github.com/user-attachments/assets/33323541-a435-4fe3-b0ac-3e9084dc6761" />
+]
