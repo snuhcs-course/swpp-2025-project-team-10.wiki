@@ -91,7 +91,7 @@ _(Note: This section will be detailed starting from Iteration 3 as per the guide
 
 ### Unit Testing & Integration Testing
 
-* **Frameworks:** We plan to use JUnit and Mockito for backend unit testing, and Espresso for Android UI and integration testing.
+* **Frameworks:** We plan to use JUnit? and Mockito? for backend unit testing, and Espresso? for Android UI and integration testing.
 * **Coverage Goals:** Our goal is to achieve over 70% test coverage for our business logic in the backend (Models and Services). For the Android client, we will focus on testing critical user flows such as user login, book registration, and the exchange process.
 
 ### Acceptance Testing
@@ -102,4 +102,6 @@ The User Acceptance Test (UAT) will be conducted based on the key user stories d
 2.  Requesting a Book Exchange
 3.  Receiving Personalized Recommendations
 4.  Finding Nearby Exchange Partners
+----------------------------
 5.  Joining a Reading Circle
+----------------------------
