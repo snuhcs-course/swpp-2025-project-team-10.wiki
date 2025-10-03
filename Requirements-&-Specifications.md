@@ -88,12 +88,12 @@ This section details the project's core functionalities through user stories in 
     * **When** I enable location-based sorting,
     * **Then** the list is re-ordered to show the closest users first.
 
-**5. Joining a Reading Circle**
-* **As a** community-oriented reader, **I want to** discover and join local reading circles, **so that** I can discuss books and share ideas with like-minded people in my area.
+**5. Discovering Books Through Others' Reviews**
+* **As a** reader, **I want to** browse other users' book reviews and notes, **so that** I can discover new perspectives and get inspiration for my next read.
 * **Acceptance Criteria:**
-    * **Given** I am on the "Community" tab,
-    * **When** I browse the list of reading circles and click "Join" on one that interests me,
-    * **Then** I become a member of that circle and can participate in its discussions.
+    * **Given** I am viewing the details of a specific book,
+    * **When** I scroll down to the "Reviews from other readers" section,
+    * **Then** I can see a list of reviews for that book, including user ratings and their written notes.
 
 ---
 
