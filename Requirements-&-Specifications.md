@@ -1,6 +1,6 @@
 # SWPP 2025 Project Team 10 - Requirements & Specifications
 
-**Project**: Book Bartering Social Network
+**Project**: Book Bartering Social Network  
 **Team**: Team 10
 
 ---
