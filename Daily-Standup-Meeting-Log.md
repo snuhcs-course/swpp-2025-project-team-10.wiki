@@ -130,28 +130,6 @@
 - 🔧 Today: Design docs & workflow 구상
 - ⚠ Blockers: .
 
-## Date: 2025-09-29 (19:50 - 20:00)
-### 👤 너밍에르뎅
-- ✅ Yesterday: SignupActivity 구현 및 sign_up.xml 수정 
-- 🔧 Today: Signup auth layout activity 정리
-- ⚠ Blockers: .
-### 👤 임수호
-- ✅ Yesterday: authorization layout 만들기 및 retrofit 구현
-- 🔧 Today: - layout refine 및 activity 구현
-- ⚠ Blockers: .
-### 👤 김성민
-- ✅ Yesterday: Code formatter bug fix
-- 🔧 Today: Code formatter 개선 진행
-- ⚠ Blockers: .
-### 👤 바트오르식
-- ✅ Yesterday: .
-- 🔧 Today: (fastapi) implement user's password encryption using passlib
-- ⚠ Blockers: .
-### 👤 방명호
-- ✅ Yesterday: figma 세부적인것들 정리 & Design docs 구상
-- 🔧 Today: Design docs & workflow 구상
-- ⚠ Blockers: .
-
 ## Date: 2025-09-30 (21:50 - 22:00)
 ### 👤 너밍에르뎅
 - ✅ Yesterday: Signup auth layout activity 정리
