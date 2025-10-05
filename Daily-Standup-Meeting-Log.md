@@ -205,9 +205,9 @@
 - ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
 - 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
-### 👤 김성민 ?
+### 👤 김성민 
 - ✅ Yesterday: backend accounts 관련 마무리 및 PR. 
-- 🔧 Today: iteration 1 제출 준비
+- 🔧 Today: backend google 및 kakao client 연동 및 테스팅
 - ⚠ Blockers:.
 ### 👤 바트오르식 ?
 - ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
@@ -227,10 +227,10 @@
 - ✅ Yesterday: iteration 1 제출 준비
 - 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
-### 👤 김성민 ? 
-- ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출 준비
-- ⚠ Blockers:.
+### 👤 김성민 
+- ✅ Yesterday: backend google 및 kakao client 연동 및 테스팅
+- 🔧 Today: backend 작동 여부 확인 및 브랜치 관리
+- ⚠ Blockers: .
 ### 👤 바트오르식 ?
 - ✅ Yesterday: iteration 1 제출 준비
 - 🔧 Today: iteration 1 제출 준비
@@ -249,9 +249,9 @@
 - ✅ Yesterday: iteration 1 제출 준비
 - 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
-### 👤 김성민 ? 
-- ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출 준비
+### 👤 김성민
+- ✅ Yesterday: backend 작동 여부 확인 및 브랜치 관리
+- 🔧 Today: frontend와 api endpoint matching 및 fix 브랜치 PR, integration test
 - ⚠ Blockers:.
 ### 👤 바트오르식 ?
 - ✅ Yesterday: iteration 1 제출 준비
@@ -259,5 +259,5 @@
 - ⚠ Blockers:.
 ### 👤 방명호
 - ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출
+- 🔧 Today: demo merge 및 iteration 1 제출
 - ⚠ Blockers: .
