@@ -196,25 +196,68 @@
 - 🔧 Today: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
 - ⚠ Blockers: .
 
-## Date: 2025-10-03 (21:50 - 22:00)
-미정
+## Date: 2025-10-03 (21:50-22:00)
 ### 👤 너밍에르뎅
-- ✅ Yesterday: 소셜 로그인 코딩
-- 🔧 Today:  Kakaotalk login 구현 
+- ✅ Yesterday: Kakaotalk login 구현 
+- 🔧 Today: 구글 계정 로그인 회원가입 구현
 - ⚠ Blockers: .
-### 👤 임수호
-- ✅ Yesterday: implementation test
-- 🔧 Today: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
+### 👤 임수호 ?
+- ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
+- 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
-### 👤 김성민
-- ✅ Yesterday: backend workspace 버그 픽스
-- 🔧 Today: backend accounts 관련 마무리 및 PR. 
+### 👤 김성민 ?
+- ✅ Yesterday: backend accounts 관련 마무리 및 PR. 
+- 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
-### 👤 바트오르식
-- ✅ Yesterday: implement reading history model.
-- 🔧 Today: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
+### 👤 바트오르식 ?
+- ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
+- 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
 ### 👤 방명호
-- ✅ Yesterday: .
-- 🔧 Today: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
+- ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의 
+- 🔧 Today: refine git wiki & update project schedule
+- ⚠ Blockers: .
+
+## Date: 2025-10-04 (21:50-22:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday:  구글 계정 로그인 회원가입 구현
+- 🔧 Today: 카카오톡 로그인 회원가입 구현
+- ⚠ Blockers:
+### 👤 임수호 ? 
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 김성민 ? 
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 바트오르식 ?
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 방명호
+- ✅ Yesterday: refine git wiki & update project schedule
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers: .
+
+## Date: 2025-10-05 (21:50-22:00)
+### 👤 너밍에르뎅
+- ✅ Yesterday:  카카오톡 로그인 회원가입 구현
+- 🔧 Today: 부추부침개 2개 섭취, schedule 작성
+ - ⚠ Blockers: .
+### 👤 임수호 ? 
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 김성민 ? 
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 바트오르식 ?
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출 준비
+- ⚠ Blockers:.
+### 👤 방명호
+- ✅ Yesterday: iteration 1 제출 준비
+- 🔧 Today: iteration 1 제출
 - ⚠ Blockers: .
