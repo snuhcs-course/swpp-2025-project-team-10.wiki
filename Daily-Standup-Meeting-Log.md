@@ -201,15 +201,15 @@
 - ✅ Yesterday: Kakaotalk login 구현 
 - 🔧 Today: 구글 계정 로그인 회원가입 구현
 - ⚠ Blockers: .
-### 👤 임수호 ?
+### 👤 임수호 
 - ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
-- 🔧 Today: iteration 1 제출 준비
+- 🔧 Today: refine layouts and Activities
 - ⚠ Blockers:.
 ### 👤 김성민 
 - ✅ Yesterday: backend accounts 관련 마무리 및 PR. 
 - 🔧 Today: backend google 및 kakao client 연동 및 테스팅
 - ⚠ Blockers:.
-### 👤 바트오르식 ?
+### 👤 바트오르식 
 - ✅ Yesterday: categorization 논의 & design documentation 초안 완성을 위한 오프라인 회의
 - 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
@@ -223,15 +223,15 @@
 - ✅ Yesterday:  구글 계정 로그인 회원가입 구현
 - 🔧 Today: 카카오톡 로그인 회원가입 구현
 - ⚠ Blockers:
-### 👤 임수호 ? 
-- ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출 준비
+### 👤 임수호 
+- ✅ Yesterday: refine layouts and Activities
+- 🔧 Today: add mocking backend test
 - ⚠ Blockers:.
 ### 👤 김성민 
 - ✅ Yesterday: backend google 및 kakao client 연동 및 테스팅
 - 🔧 Today: backend 작동 여부 확인 및 브랜치 관리
 - ⚠ Blockers: .
-### 👤 바트오르식 ?
+### 👤 바트오르식
 - ✅ Yesterday: iteration 1 제출 준비
 - 🔧 Today: iteration 1 제출 준비
 - ⚠ Blockers:.
@@ -245,19 +245,19 @@
 - ✅ Yesterday:  카카오톡 로그인 회원가입 구현
 - 🔧 Today: 부추부침개 2개 섭취, schedule 작성
  - ⚠ Blockers: .
-### 👤 임수호 ? 
+### 👤 임수호 
 - ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출 준비
+- 🔧 Today: Add Jwt authentication
 - ⚠ Blockers:.
 ### 👤 김성민
 - ✅ Yesterday: backend 작동 여부 확인 및 브랜치 관리
 - 🔧 Today: frontend와 api endpoint matching 및 fix 브랜치 PR, integration test
 - ⚠ Blockers:.
-### 👤 바트오르식 ?
+### 👤 바트오르식 
 - ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: iteration 1 제출 준비
+- 🔧 Today: Accounts Related API Endpoints Implementation
 - ⚠ Blockers:.
 ### 👤 방명호
 - ✅ Yesterday: iteration 1 제출 준비
-- 🔧 Today: demo merge 및 iteration 1 제출
+- 🔧 Today: demo merge & iteration 1 제출
 - ⚠ Blockers: .
