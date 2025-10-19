@@ -6,10 +6,17 @@
 ---
 
 ## Document Revision History
-| version | date                 | message                |
-| ------- | -------------------- | ---------------------- |
-| 1.0     | 2025-10-03 | initial |
-|         |                      |                        |
+| version | date                 | message                                  |
+| ------- | -------------------- | -----------------------------------------|
+| 2.0     | 2025-10-19           | Iteration 2 update( features & UI refine)|
+|         |                      |                                          |
+
+---
+## Iteration 2 Changes (Snapshot)
+
+- Connected **User Information Backend** – user profile and account data now fetched and updated through API.  
+- Implemented **Book Review Posting** – users can create and submit reviews successfully.  
+- Completed **Home Feed Frontend** – main feed UI shows book cards and updates correctly.
 
 ---
 
