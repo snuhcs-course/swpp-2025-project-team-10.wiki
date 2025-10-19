@@ -1,3 +1,4 @@
+# Iteration 1
 ## Date: 2025-09-24 (08:50 - 09:00)
 ### 👤 너밍에르뎅
 - ✅ Yesterday: .
@@ -261,3 +262,6 @@
 - ✅ Yesterday: iteration 1 제출 준비
 - 🔧 Today: demo merge & iteration 1 제출
 - ⚠ Blockers: .
+# Iteration 2
+
+
