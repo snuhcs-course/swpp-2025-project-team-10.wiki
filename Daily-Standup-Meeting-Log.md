@@ -263,5 +263,24 @@
 - 🔧 Today: demo merge & iteration 1 제출
 - ⚠ Blockers: .
 # Iteration 2
+## Date: 2025-10-14
+### 👤 너밍에르뎅
+- 🔧 Today: Team meeting – planning, admin & discussion
+ - ⚠ Blockers: .
+### 👤 임수호 
+- 🔧 Today: Team meeting – planning, admin & discussionn
+- ⚠ Blockers:.
+### 👤 김성민
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 바트오르식 
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 방명호
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers: .
+
+
+
 
 
