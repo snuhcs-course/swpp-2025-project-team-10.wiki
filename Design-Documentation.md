@@ -8,7 +8,7 @@
 ## Document Revision History
 | version | date                 | message                |
 | ------- | -------------------- | ---------------------- |
-| 2.0     | 2025-10-19 | initial |Iteration 2 update (user info API, review posting, home feed UI)
+| 2.0     | 2025-10-19  |Iteration 2 update (user info API, review posting, home feed UI)
 |         |                      |                        |
 
 ---
