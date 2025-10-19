@@ -303,6 +303,14 @@
 - ✅ Yesterday: Completion of Code Formatter and Linter
 - 🔧 Today: Basic Pipelines for Synthetic Data 계획 
  - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Implement User post, comment, like post, like comment
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Schedule Sheet 작성 & 정리 
+ - ⚠ Blockers: .
 ## Date: 2025-10-19
 ### 👤 김성민
 - ✅ Yesterday: Basic Pipelines for Synthetic Data 계획 
@@ -317,8 +325,8 @@
 - 🔧 Today: Team Meeting, Front + Back Integration Test, Demo 영상 녹화
  - ⚠ Blockers: .
 ### 👤 바트오르식
-- ✅ Yesterday: 
-- 🔧 Today: Team Meeting, Front + Back Integration Test
+- ✅ Yesterday: Implement User post, comment, like post, like comment
+- 🔧 Today: Team Meeting, Implement User post, comment, like post, like comment 마무리 
  - ⚠ Blockers: .
 ### 👤 너밍에르뎅
 - ✅ Yesterday: Schedule Sheet 정리
