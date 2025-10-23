@@ -8,6 +8,7 @@
 ## Document Revision History
 | version | date                 | message                                  |
 | ------- | -------------------- | -----------------------------------------|
+| 1.0     | 2025-10-03           | initial                                  |
 | 2.0     | 2025-10-19           | Iteration 2 update( features & UI refine)|
 |         |                      |                                          |
 
