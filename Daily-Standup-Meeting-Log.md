@@ -284,11 +284,13 @@
 - ✅ Yesterday: Team meeting – planning, admin & discussion
 - 🔧 Today: 홈 화면, 홈 화면 정렬, 시간 표시 기능 front-end 구현  
  - ⚠ Blockers: .
+
 ## Date: 2025-10-16
 ### 👤 너밍에르뎅
 - ✅ Yesterday: 
 - 🔧 Today: TA meeting document 준비 
  - ⚠ Blockers: .
+
 ## Date: 2025-10-17
 ### 👤 김성민
 - ✅ Yesterday: 
@@ -332,6 +334,7 @@
 - ✅ Yesterday: Schedule Sheet 정리
 - 🔧 Today: Team Meeting, Iteration 2 submission 정리 
  - ⚠ Blockers: .
+
 # Iteration 3
 
 ## Date: 2025-10-22
@@ -366,19 +369,24 @@
 - ✅ Yesterday: 시험공부
 - 🔧 Today: create midterm presentation slide
 - ⚠ Blockers: 시험공부
+### 👤 김성민
+- ✅ Yesterday: Added PR for CI/CD workflows and PR template for automated quality checks
+- 🔧 Today: Initialize AI model project structure and set up development environment for LLM-powered recommendation system
+- ⚠ Blockers: .
 
 ## Date: 2025-10-25
 ### 👤 방명호
 - ✅ Yesterday:  create midterm presentation slide
 - 🔧 Today: refine midterm presentation slide
 - ⚠ Blockers: 가을 야구, 중간고사
+## 👤 김성민
+- ✅ Yesterday: Initialized AI model project structure with pyproject.toml and environment configuration
+- 🔧 Today: Design and implement core data entities (User, Item, Preference, BarterMatch) for AI processing
+- ⚠ Blockers: .
 
 ## Date: 2025-10-26
 ### 👤 임수호 
 - 🔧 Today: Made demo video for midterm presentation. Fix [Fix home mvvm pattern and layout constant
-- ⚠ Blockers:.
-### 👤 김성민
-- 🔧 Today: Reviewed presentation slides.
 - ⚠ Blockers:.
 ### 👤 바트오르식 
 - 🔧 Today: Reviewed presentation slides and uploaded to the etl.
@@ -386,13 +394,21 @@
 ### 👤 방명호
 - 🔧 Today: Reviewed presentation slides.
 - ⚠ Blockers: .
-
+### 👤 김성민
+- ✅ Yesterday: Implemented core data entities for AI model
+- 🔧 Today: Build LLM integration layer with unified client supporting OpenAI and local models
+- ⚠ Blockers: .
 
 ## Date: 2025-10-27
 ### 👤 바트오르식
 - ✅ Yesterday: 시험 공부
 - 🔧 Today: 책 교환 로직 구성 시작
 - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Created LLM client with OpenAI and local model support
+- 🔧 Today: Implement two-LLM reasoning trajectory (BookBot and CriticBot) for transparent recommendations
+- ⚠ Blockers: .
+
 
 ## Date: 2025-10-28
 ### 👤 방명호
@@ -403,28 +419,72 @@
 - ✅ Yesterday: 책 교환 로직 구성 시작
 - 🔧 Today: 책 교환 로직 구성 진행
 - ⚠ Blockers: .
-### 👤 김성민 
-- ✅ Yesterday: 중간 발표 준비. 
-- 🔧 Today: 중간 발표
-- ⚠ Blockers:.
+### 👤 김성민
+- ✅ Yesterday: Implemented two-LLM reasoning architecture with BookBot and CriticBot
+- 🔧 Today: Build market graph system with bipartite graph structure for barter opportunity modeling
+- ⚠ Blockers: .
 
 ## Date: 2025-10-29
 ### 👤 방명호
 - ✅ Yesterday: 백엔드 user categorization 로직 구성 시작
 - 🔧 Today: fix pr check error
 - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Built market graph system for barter opportunities
+- 🔧 Today: Implement candidate generation logic with cycle detection and bundle expansion algorithms
+- ⚠ Blockers: .
 
 ## Date: 2025-10-30
 ### 👤 김성민
-- ✅ Yesterday: 
-- 🔧 Today: "chore: Add VS Code development tools and configuration" PR
-- ⚠ Blockers:.
+- ✅ Yesterday: Implemented candidate generation with cycle detection and bundle expansion
+- 🔧 Today: Develop multi-objective ranking model and LLM-based negotiation agents (TraderAgent, OfferAgent)
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: fix pr check error
+- 🔧 Today: Refine profile tab
+- ⚠ Blockers: .
+
+## Date: 2025-10-31
+### 👤 김성민
+- ✅ Yesterday: Developed ranking model and negotiation agents
+- 🔧 Today: Build end-to-end recommendation pipeline and data adapters for Django backend and Kotlin frontend
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: Refine profile tab
+- 🔧 Today: Refine profile tab
+- ⚠ Blockers: .
 
 ## Date: 2025-11-1
 ### 👤 바트오르식
 - ✅ Yesterday: bartering and notification api 구성 진행
 - 🔧 Today: bartering and notification api 구성 끝. PR 올리기.
 - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Built recommendation pipeline and data adapters for backend/frontend integration
+- 🔧 Today: Add visualization utilities, example scenarios (Korean/English), and comprehensive test suite
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: Refine profile tab
+- 🔧 Today: Implement barter logic
+- ⚠ Blockers: .
+
+
+## Date: 2025-11-02
+### 👤 김성민
+- ✅ Yesterday: Added visualization utilities, examples, and test suite
+- 🔧 Today: Complete documentation (README), finalize dependencies, create PR for AI model initialization
+- ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday: Implement barter logic
+- 🔧 Today: Implement barter logic
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: Finish barter api and notification api
+- 🔧 Today: Prepare the files to upload
+- ⚠ Blockers: .
+
+
+
 
 
 
