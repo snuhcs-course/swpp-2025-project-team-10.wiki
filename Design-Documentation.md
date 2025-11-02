@@ -10,7 +10,7 @@
 | ------- | -------------------- | ---------------------- |
 | 1.0     | 2025-10-03           | initial                |
 | 2.0     | 2025-10-19  |Iteration 2 update (user info API, review posting, home feed UI) |
-| 3.0     | 2025-11-2   |Iteration 3 update. Implementation of my book and search |
+| 3.0     | 2025-11-2   |Iteration 3 update (testing and ci/cd pr check on github) |
 
 ---
 
