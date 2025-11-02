@@ -332,6 +332,218 @@
 - ✅ Yesterday: Schedule Sheet 정리
 - 🔧 Today: Team Meeting, Iteration 2 submission 정리 
  - ⚠ Blockers: .
+# Iteration 3
+## Date: 2025-10-21
+### 👤 너밍에르뎅
+- 🔧 Today: Team meeting – planning, admin & discussion
+ - ⚠ Blockers: .
+### 👤 임수호 
+- 🔧 Today: Team meeting – planning, admin & discussionn
+- ⚠ Blockers:.
+### 👤 김성민
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 바트오르식 
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 방명호
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers: .
+## Date: 2025-10-22
+### 👤 임수호
+- ✅ Yesterday: Team meeting – planning, admin & discussion
+- 🔧 Today: 홈 화면, 홈 화면 정렬, 시간 표시 기능 front-end 구현  
+ - ⚠ Blockers: .
+## Date: 2025-10-16
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: TA meeting document 준비 
+ - ⚠ Blockers: .
+## Date: 2025-10-17
+### 👤 김성민
+- ✅ Yesterday: 
+- 🔧 Today: Completion of Code Formatter and Linter
+ - ⚠ Blockers: .
+## Date: 2025-10-18
+### 👤 임수호
+- ✅ Yesterday: 
+- 🔧 Today: Implement Book Review Posting 
+ - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Completion of Code Formatter and Linter
+- 🔧 Today: Basic Pipelines for Synthetic Data 계획 
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Implement User post, comment, like post, like comment
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Schedule Sheet 작성 & 정리 
+ - ⚠ Blockers: .
+## Date: 2025-10-19
+### 👤 김성민
+- ✅ Yesterday: Basic Pipelines for Synthetic Data 계획 
+- 🔧 Today: Team Meeting, ML Module Design, Front + Back Integration Test
+ - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test(Home Feed Back-end Integration) 
+ - ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test, Demo 영상 녹화
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: Implement User post, comment, like post, like comment
+- 🔧 Today: Team Meeting, Implement User post, comment, like post, like comment 마무리 
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Schedule Sheet 정리
+- 🔧 Today: Team Meeting, Iteration 2 submission 정리 
+ - ⚠ Blockers: .
+# Iteration 2
+## Date: 2025-10-14
+### 👤 너밍에르뎅
+- 🔧 Today: Team meeting – planning, admin & discussion
+ - ⚠ Blockers: .
+### 👤 임수호 
+- 🔧 Today: Team meeting – planning, admin & discussionn
+- ⚠ Blockers:.
+### 👤 김성민
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 바트오르식 
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 방명호
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers: .
+## Date: 2025-10-15
+### 👤 임수호
+- ✅ Yesterday: Team meeting – planning, admin & discussion
+- 🔧 Today: 홈 화면, 홈 화면 정렬, 시간 표시 기능 front-end 구현  
+ - ⚠ Blockers: .
+## Date: 2025-10-16
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: TA meeting document 준비 
+ - ⚠ Blockers: .
+## Date: 2025-10-17
+### 👤 김성민
+- ✅ Yesterday: 
+- 🔧 Today: Completion of Code Formatter and Linter
+ - ⚠ Blockers: .
+## Date: 2025-10-18
+### 👤 임수호
+- ✅ Yesterday: 
+- 🔧 Today: Implement Book Review Posting 
+ - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Completion of Code Formatter and Linter
+- 🔧 Today: Basic Pipelines for Synthetic Data 계획 
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Implement User post, comment, like post, like comment
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Schedule Sheet 작성 & 정리 
+ - ⚠ Blockers: .
+## Date: 2025-10-19
+### 👤 김성민
+- ✅ Yesterday: Basic Pipelines for Synthetic Data 계획 
+- 🔧 Today: Team Meeting, ML Module Design, Front + Back Integration Test
+ - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test(Home Feed Back-end Integration) 
+ - ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test, Demo 영상 녹화
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: Implement User post, comment, like post, like comment
+- 🔧 Today: Team Meeting, Implement User post, comment, like post, like comment 마무리 
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Schedule Sheet 정리
+- 🔧 Today: Team Meeting, Iteration 2 submission 정리 
+ - ⚠ Blockers: .
+# Iteration 2
+## Date: 2025-10-14
+### 👤 너밍에르뎅
+- 🔧 Today: Team meeting – planning, admin & discussion
+ - ⚠ Blockers: .
+### 👤 임수호 
+- 🔧 Today: Team meeting – planning, admin & discussionn
+- ⚠ Blockers:.
+### 👤 김성민
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 바트오르식 
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers:.
+### 👤 방명호
+- 🔧 Today: Team meeting – planning, admin & discussion
+- ⚠ Blockers: .
+## Date: 2025-10-15
+### 👤 임수호
+- ✅ Yesterday: Team meeting – planning, admin & discussion
+- 🔧 Today: 홈 화면, 홈 화면 정렬, 시간 표시 기능 front-end 구현  
+ - ⚠ Blockers: .
+## Date: 2025-10-16
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: TA meeting document 준비 
+ - ⚠ Blockers: .
+## Date: 2025-10-17
+### 👤 김성민
+- ✅ Yesterday: 
+- 🔧 Today: Completion of Code Formatter and Linter
+ - ⚠ Blockers: .
+## Date: 2025-10-18
+### 👤 임수호
+- ✅ Yesterday: 
+- 🔧 Today: Implement Book Review Posting 
+ - ⚠ Blockers: .
+### 👤 김성민
+- ✅ Yesterday: Completion of Code Formatter and Linter
+- 🔧 Today: Basic Pipelines for Synthetic Data 계획 
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Implement User post, comment, like post, like comment
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Schedule Sheet 작성 & 정리 
+ - ⚠ Blockers: .
+## Date: 2025-10-19
+### 👤 김성민
+- ✅ Yesterday: Basic Pipelines for Synthetic Data 계획 
+- 🔧 Today: Team Meeting, ML Module Design, Front + Back Integration Test
+ - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test(Home Feed Back-end Integration) 
+ - ⚠ Blockers: .
+### 👤 방명호
+- ✅ Yesterday:  
+- 🔧 Today: Team Meeting, Front + Back Integration Test, Demo 영상 녹화
+ - ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: Implement User post, comment, like post, like comment
+- 🔧 Today: Team Meeting, Implement User post, comment, like post, like comment 마무리 
+ - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Schedule Sheet 정리
+- 🔧 Today: Team Meeting, Iteration 2 submission 정리 
+ - ⚠ Blockers: .
+
+
 
 
 
