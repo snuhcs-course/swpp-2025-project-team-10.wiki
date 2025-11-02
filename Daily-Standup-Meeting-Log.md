@@ -377,6 +377,10 @@
 - ✅ Yesterday: 책 교환 로직 구성 시작
 - 🔧 Today: 책 교환 로직 구성 진행
 - ⚠ Blockers: .
+### 👤 김성민 
+- ✅ Yesterday: 중간 발표 준비. 
+- 🔧 Today: 중간 발표
+- ⚠ Blockers:.
 
 ## Date: 2025-10-29
 ### 👤 방명호
