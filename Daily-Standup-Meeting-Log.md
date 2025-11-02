@@ -418,7 +418,6 @@
 - 🔧 Today: Implement two-LLM reasoning trajectory (BookBot and CriticBot) for transparent recommendations
 - ⚠ Blockers: .
 
-
 ## Date: 2025-10-28
 ### 👤 방명호
 - ✅ Yesterday: 중간고사 끝
@@ -432,6 +431,11 @@
 - ✅ Yesterday: Implemented two-LLM reasoning architecture with BookBot and CriticBot
 - 🔧 Today: Build market graph system with bipartite graph structure for barter opportunity modeling
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: .
+- 🔧 Today: Feat/Notif UI wireframe refine
+- ⚠ Blockers: .
+
 
 ## Date: 2025-10-29
 ### 👤 방명호
@@ -446,6 +450,11 @@
 - ✅ Yesterday: .
 - 🔧 Today: make unit test of home viewmodel
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Feat/Notif UI wireframe refine
+- 🔧 Today: Implementing Notification feature
+- ⚠ Blockers: .
+
 
 ## Date: 2025-10-30
 ### 👤 김성민
@@ -459,6 +468,10 @@
 ### 👤 임수호
 - ✅ Yesterday: test home viewmodel
 - 🔧 Today: test library view model
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Implementing Notification feature
+- 🔧 Today:
 - ⚠ Blockers: .
 
 ## Date: 2025-10-31
@@ -474,6 +487,11 @@
 - ✅ Yesterday: test library view model
 - 🔧 Today: design barter logic and layout
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Apply MVVM pattern to Notification feature
+- 🔧 Today: Onboarding survey front implementation start
+- ⚠ Blockers: .
+
 
 ## Date: 2025-11-1
 ### 👤 바트오르식
@@ -491,6 +509,10 @@
 ### 👤 임수호
 - ✅ Yesterday: design barter
 - 🔧 Today: implement bartering ui
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Onboarding survey front implementation start
+- 🔧 Today: Implement MVVM architecture for onboarding survey
 - ⚠ Blockers: .
 
 ## Date: 2025-11-02
@@ -510,10 +532,7 @@
 - ✅ Yesterday: implement bartering
 - 🔧 Today: implement bookself, search fragment
 - ⚠ Blockers: .
-
-
-
-
-
-
-
+### 👤 너밍에르뎅
+- ✅ Yesterday: Implement MVVM architecture for onboarding survey
+- 🔧 Today: Complete implementation of Notification & Onboarding Survey features (excluding tests)
+- ⚠ Blockers: .
