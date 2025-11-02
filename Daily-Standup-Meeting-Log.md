@@ -350,6 +350,17 @@
 ### 👤 방명호
 - 🔧 Today: Team meeting – planning, admin & discussion
 - ⚠ Blockers: .
+
+## Date: 2015-10-23
+### 👤 김성민
+- ✅ Yesterday: online team meeting
+- 🔧 Today: Added PR for CI/CD workflows and PR template for automated quality checks
+- ⚠ Blockers:.
+### 👤 바트오르식
+- ✅ Yesterday: online team meeting
+- 🔧 Today: Added post create API and added test cases for post create and post like. PR created.
+- ⚠ Blockers:.
+
 ## Date: 2025-10-24
 ### 👤 방명호
 - ✅ Yesterday: 시험공부
@@ -361,6 +372,21 @@
 - ✅ Yesterday:  create midterm presentation slide
 - 🔧 Today: refine midterm presentation slide
 - ⚠ Blockers: 가을 야구, 중간고사
+
+## Date: 2025-10-26
+### 👤 임수호 
+- 🔧 Today: Made demo video for midterm presentation. Fix [Fix home mvvm pattern and layout constant
+- ⚠ Blockers:.
+### 👤 김성민
+- 🔧 Today: Reviewed presentation slides.
+- ⚠ Blockers:.
+### 👤 바트오르식 
+- 🔧 Today: Reviewed presentation slides and uploaded to the etl.
+- ⚠ Blockers:.
+### 👤 방명호
+- 🔧 Today: Reviewed presentation slides.
+- ⚠ Blockers: .
+
 
 ## Date: 2025-10-27
 ### 👤 바트오르식
@@ -387,6 +413,12 @@
 - ✅ Yesterday: 백엔드 user categorization 로직 구성 시작
 - 🔧 Today: fix pr check error
 - ⚠ Blockers: .
+
+## Date: 2025-10-30
+### 👤 김성민
+- ✅ Yesterday: 
+- 🔧 Today: "chore: Add VS Code development tools and configuration" PR
+- ⚠ Blockers:.
 
 ## Date: 2025-11-1
 ### 👤 바트오르식
