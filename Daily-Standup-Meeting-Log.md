@@ -373,6 +373,10 @@
 - ✅ Yesterday: Added PR for CI/CD workflows and PR template for automated quality checks
 - 🔧 Today: Initialize AI model project structure and set up development environment for LLM-powered recommendation system
 - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: Refactor home fragment to mvvm pattern
+- ⚠ Blockers: .
 
 ## Date: 2025-10-25
 ### 👤 방명호
@@ -383,11 +387,16 @@
 - ✅ Yesterday: Initialized AI model project structure with pyproject.toml and environment configuration
 - 🔧 Today: Design and implement core data entities (User, Item, Preference, BarterMatch) for AI processing
 - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: refactor home fragment
+- 🔧 Today: Refine Profile UI
+- ⚠ Blockers: .
 
 ## Date: 2025-10-26
 ### 👤 임수호 
-- 🔧 Today: Made demo video for midterm presentation. Fix [Fix home mvvm pattern and layout constant
-- ⚠ Blockers:.
+- ✅ Yesterday: Refine profile UI
+- 🔧 Today: Start bartering ui
+- ⚠ Blockers: .
 ### 👤 바트오르식 
 - 🔧 Today: Reviewed presentation slides and uploaded to the etl.
 - ⚠ Blockers:.
@@ -433,6 +442,10 @@
 - ✅ Yesterday: Built market graph system for barter opportunities
 - 🔧 Today: Implement candidate generation logic with cycle detection and bundle expansion algorithms
 - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: make unit test of home viewmodel
+- ⚠ Blockers: .
 
 ## Date: 2025-10-30
 ### 👤 김성민
@@ -443,6 +456,10 @@
 - ✅ Yesterday: fix pr check error
 - 🔧 Today: Refine profile tab
 - ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: test home viewmodel
+- 🔧 Today: test library view model
+- ⚠ Blockers: .
 
 ## Date: 2025-10-31
 ### 👤 김성민
@@ -452,6 +469,10 @@
 ### 👤 방명호
 - ✅ Yesterday: Refine profile tab
 - 🔧 Today: Refine profile tab
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: test library view model
+- 🔧 Today: design barter logic and layout
 - ⚠ Blockers: .
 
 ## Date: 2025-11-1
@@ -467,7 +488,10 @@
 - ✅ Yesterday: Refine profile tab
 - 🔧 Today: Implement barter logic
 - ⚠ Blockers: .
-
+### 👤 임수호
+- ✅ Yesterday: design barter
+- 🔧 Today: implement bartering ui
+- ⚠ Blockers: .
 
 ## Date: 2025-11-02
 ### 👤 김성민
@@ -482,8 +506,10 @@
 - ✅ Yesterday: Finish barter api and notification api
 - 🔧 Today: Prepare the files to upload
 - ⚠ Blockers: .
-
-
+### 👤 임수호
+- ✅ Yesterday: implement bartering
+- 🔧 Today: implement bookself, search fragment
+- ⚠ Blockers: .
 
 
 
