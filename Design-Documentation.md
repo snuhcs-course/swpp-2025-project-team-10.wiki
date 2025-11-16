@@ -1517,10 +1517,12 @@ sequenceDiagram
 | Frontend UI | - | - | ✓ | 70%+ |
 | **Overall** | **70%** | **20%** | **10%** | **80%+** |
 
-**Frontend Test Coverage**
+**Frontend Test Coverage**:
+
 <img width="917" height="900" alt="frontend test coverage" src="https://github.com/user-attachments/assets/81168294-5f23-43be-a4f0-930c0904c826" />
 
-**Backend Test Coverage**
+**Backend Test Coverage**:
+
 <img width="372" height="540" alt="backend test coverage" src="https://github.com/user-attachments/assets/7063d463-e307-4844-8fc6-5e9d27518a6d" />
 
 **Test Execution**:
