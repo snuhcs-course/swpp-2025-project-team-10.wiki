@@ -568,6 +568,10 @@
 - ✅ Yesterday: team meating preparing for HE
 - 🔧 Today: .
 - ⚠ Blockers: prepare midterm
+### 👤 바트오르식
+- ✅ Yesterday: Team meeting
+- 🔧 Today: Start implementing Book API and Book Search
+- ⚠ Blockers: .
 
 ## Date: 2025-11-05
 ### 👤 김성민
@@ -586,6 +590,10 @@
 - ✅ Yesterday: 
 - 🔧 Today: align the API between the backend and frontend
 - ⚠ Blockers: 
+### 👤 바트오르식
+- ✅ Yesterday: Start implementing Book API and Book Search
+- 🔧 Today: Finish implementing Book API and Book Search
+- ⚠ Blockers: .
 
 ## Date: 2025-11-06
 ### 👤 김성민
@@ -599,6 +607,10 @@
 ### 👤 임수호
 - ✅ Yesterday: refine UI and prepare HE
 - 🔧 Today: ready for lab meeting, team meeting reviewing HE
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: Finish implementing Book API and Book Search
+- 🔧 Today: Write test codes and debugging for Book API and Book Search 
 - ⚠ Blockers: .
 
 ## Date: 2025-11-07
@@ -742,6 +754,10 @@
 - ✅ Yesterday: Onboarding survey backend 초기 코드 구현
 - 🔧 Today:  Align: Integrate backend API with frontend functionality and resolve integration/alignment errors (onboarding survey, add book review field)
 - ⚠ Blockers: 
+### 👤 바트오르식
+- ✅ Yesterday: .
+- 🔧 Today: Align: Integrate backend API with frontend functionality and resolve integration/alignment errors (onboarding survey, add book review field)
+- ⚠ Blockers: .
 
 ## Date: 2025-11-16
 ### 👤 김성민
@@ -760,3 +776,7 @@
 - ✅ Yesterday: Align: Integrate backend API with frontend functionality
 - 🔧 Today:  Implementing comment feature
 - ⚠ Blockers: 
+### 👤 바트오르식
+- ✅ Yesterday: Align: Integrate backend API with frontend functionality and resolve integration/alignment errors (onboarding survey, add book review field)
+- 🔧 Today: Debugging for add book and book detail
+- ⚠ Blockers: .
