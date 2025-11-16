@@ -10,7 +10,7 @@
 | ------- | -------------------- | -----------------------------------------|
 | 1.0     | 2025-10-03           | initial                                  |
 | 2.0     | 2025-10-19           | Iteration 2 update( features & UI refine)|
-|         |                      |                                          |
+| 3.0     | 2025-11-16           | Iteration 4 update                       |
 
 ---
 ## Iteration 2 Changes (Snapshot)
