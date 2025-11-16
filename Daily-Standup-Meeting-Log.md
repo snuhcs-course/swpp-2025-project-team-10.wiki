@@ -536,3 +536,88 @@
 - ✅ Yesterday: Implement MVVM architecture for onboarding survey
 - 🔧 Today: Complete implementation of Notification & Onboarding Survey features (excluding tests)
 - ⚠ Blockers: .
+
+# iteration 4
+## Date: 2025-11-03
+### 👤 임수호
+- ✅ Yesterday: implement bookself, search fragment
+- 🔧 Today: team meating preparing for HE
+- ⚠ Blockers: .
+
+## Date: 2025-11-04
+### 👤 임수호
+- ✅ Yesterday: team meating preparing for HE
+- 🔧 Today: .
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-05
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: refine UI and prepare HE
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-06
+### 👤 임수호
+- ✅ Yesterday: refine UI and prepare HE
+- 🔧 Today: ready for lab meeting, team meeting reviewing HE
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-07
+### 👤 임수호
+- ✅ Yesterday: ready for lab meeting, team meeting reviewing HE
+- 🔧 Today: refine trivial ui reviewed in HE
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-08
+### 👤 임수호
+- ✅ Yesterday: refine trivial ui reviewed in HE
+- 🔧 Today: start implementing user profile detail page 
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-09
+### 👤 임수호
+- ✅ Yesterday: start implementing user profile detail page
+- 🔧 Today: finish implementing user profile
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-10
+### 👤 임수호
+- ✅ Yesterday: finish implementing user profile
+- 🔧 Today: start implementing book detail page
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-11
+### 👤 임수호
+- ✅ Yesterday: finish implementing user profile
+- 🔧 Today: refine book detail page to reuse
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-12
+### 👤 임수호
+- ✅ Yesterday: refine book detail page to reuse
+- 🔧 Today: finish detail page, start bartering request
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-13
+### 👤 임수호
+- ✅ Yesterday: finish detail page, start bartering request
+- 🔧 Today: finish bartering request, implement bartering approval
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-14
+### 👤 임수호
+- ✅ Yesterday: finish bartering request, implement bartering approval
+- 🔧 Today: ready for alignment team meeting
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-15
+### 👤 임수호
+- ✅ Yesterday: ready for alignment team meeting
+- 🔧 Today: team meeting for FE/BE alignment
+- ⚠ Blockers: prepare midterm
+
+## Date: 2025-11-16
+### 👤 임수호
+- ✅ Yesterday: team meeting for FE/BE alignment
+- 🔧 Today: finish alignment, fix testing
+- ⚠ Blockers: prepare midterm
