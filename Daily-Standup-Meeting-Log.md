@@ -539,6 +539,10 @@
 
 # iteration 4
 ## Date: 2025-11-03
+### 👤 김성민
+- ✅ Yesterday: Complete documentation (README), finalize dependencies, create PR for AI model initialization
+- 🔧 Today: take a team meeting for HE and review full-stack scripts
+- ⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: Refine barter logic & Create dummy data & Implement Book API 
 - 🔧 Today: Fix home feed, bookshelf and user profile
@@ -547,8 +551,15 @@
 - ✅ Yesterday: implement bookself, search fragment
 - 🔧 Today: team meating preparing for HE
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Team Meeting 참여
+- ⚠ Blockers: 
 
 ## Date: 2025-11-04
+### 👤 김성민
+- ✅ Yesterday: Iter4 kickoff meeting
+- 🔧 Today: Design the basic RF model and test latency
 ### 👤 방명호
 - ✅ Yesterday: Refine barter logic & Create dummy data & Implement Book API 
 - 🔧 Today: Fix home feed, bookshelf and user profile
@@ -559,6 +570,10 @@
 - ⚠ Blockers: prepare midterm
 
 ## Date: 2025-11-05
+### 👤 김성민
+- ✅ Yesterday: Design the RF model with some tests
+- 🔧 Today: Start to develop the external book API crawling pipeline
+- ⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: Fix home feed, bookshelf and user profile
 - 🔧 Today: fix validation issues & launch a server on AWS
@@ -566,9 +581,17 @@
 ### 👤 임수호
 - ✅ Yesterday: .
 - 🔧 Today: refine UI and prepare HE
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: align the API between the backend and frontend
+- ⚠ Blockers: 
 
 ## Date: 2025-11-06
+### 👤 김성민
+✅ Yesterday: Finalized the Kakao crawling architecture and `ExternalBook` schema with the ML team.
+🔧 Today: Finish the normalizer plus HTML-scrubbing helpers and record the first mocked Kakao responses for unit tests.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: fix validation issues & launch a server on AWS
 - 🔧 Today: Preparation for HE & barter logic, todo 등 team meeting
@@ -576,9 +599,13 @@
 ### 👤 임수호
 - ✅ Yesterday: refine UI and prepare HE
 - 🔧 Today: ready for lab meeting, team meeting reviewing HE
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-07
+### 👤 김성민
+✅ Yesterday: Normalizer + mock harness landed with green tests.
+🔧 Today: Thread the Kakao pipeline through the import orchestrator, add caching stubs, and verify duplicate ISBN handling end to end.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: Preparation for HE & barter logic, todo 등 team meeting
 - 🔧 Today: relax after HE
@@ -586,9 +613,13 @@
 ### 👤 임수호
 - ✅ Yesterday: ready for lab meeting, team meeting reviewing HE
 - 🔧 Today: refine trivial ui reviewed in HE
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-08
+### 👤 김성민
+✅ Yesterday: Pipeline now emits deduped `ExternalBook` payloads into the ingest buffer.
+🔧 Today: Design the lightweight metadata cache, add retry/backoff instrumentation, and capture a labeled sample set for RF training.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: relax after HE
 - 🔧 Today: think how to improve barter logic
@@ -596,9 +627,13 @@
 ### 👤 임수호
 - ✅ Yesterday: refine trivial ui reviewed in HE
 - 🔧 Today: start implementing user profile detail page 
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-09
+### 👤 김성민
+✅ Yesterday: Cache design plus retry metrics completed and sample set captured.
+🔧 Today: Wire the crawler output into the feature builder so RF candidates can ingest fresh Kakao metadata, and script the Celery task skeleton.
+⚠ Blockers: Waiting on higher Kakao API quotas before running lengthy crawls.
 ### 👤 방명호
 - ✅ Yesterday: think how to improve barter logic
 - 🔧 Today: fix barter logic
@@ -606,9 +641,13 @@
 ### 👤 임수호
 - ✅ Yesterday: start implementing user profile detail page
 - 🔧 Today: finish implementing user profile
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-10
+### 👤 김성민
+✅ Yesterday: Feature builder consumes crawler output and Celery skeleton runs locally.
+🔧 Today: Expose the external search pipeline via a service layer for the app, add pagination/query validation, and extend fixtures for RF feature tests.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: fix barter logic
 - 🔧 Today: fix barter logic
@@ -616,9 +655,13 @@
 ### 👤 임수호
 - ✅ Yesterday: finish implementing user profile
 - 🔧 Today: start implementing book detail page
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-11
+### 👤 김성민
+✅ Yesterday: Service layer paginates Kakao results and RF fixtures cover the new feature paths.
+🔧 Today: Push manual crawl batches through Celery, log summaries for later replay, and start mapping RF feature slots to the upcoming LLM prompts.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: fix barter logic
 - 🔧 Today: fix barter logic & align backend with frontend
@@ -626,9 +669,13 @@
 ### 👤 임수호
 - ✅ Yesterday: finish implementing user profile
 - 🔧 Today: refine book detail page to reuse
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
 
 ## Date: 2025-11-12
+### 👤 김성민
+✅ Yesterday: Manual batches finished and RF feature-to-prompt mapping draft in place.
+🔧 Today: Run full dry runs that feed RF outputs into the LLM translator stub and capture transcripts for review.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: fix barter logic & align backend with frontend
 - 🔧 Today: Improve test coverage at Backend
@@ -636,9 +683,17 @@
 ### 👤 임수호
 - ✅ Yesterday: refine book detail page to reuse
 - 🔧 Today: finish detail page, start bartering request
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today:  Fix: Invalid login attempt & home feed sort issue
+- ⚠ Blockers: 
 
 ## Date: 2025-11-13
+### 👤 김성민
+✅ Yesterday: Dry runs plus translator transcripts archived for analysis.
+🔧 Today: Implement the RF→LLM translator (normalizing utility/fairness/risk slots) and add deterministic tests for the prompt scaffolding.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: Improve test coverage at Backend
 - 🔧 Today: Implement: Store logic for Barter Transaction History & Implement DELETE for wishlist, my book, review, comment (~11.16)
@@ -646,9 +701,17 @@
 ### 👤 임수호
 - ✅ Yesterday: finish detail page, start bartering request
 - 🔧 Today: finish bartering request, implement bartering approval
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday:  Fix: Invalid login attempt & home feed sort issue
+- 🔧 Today: Debugging onboarding survey front
+- ⚠ Blockers: 
 
 ## Date: 2025-11-14
+### 👤 김성민
+✅ Yesterday: Translator implementation + tests merged.
+🔧 Today: Tune the prompts with ablation runs (RF-only vs RF→LLM) and draft integration docs for the model pipeline.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: Implement: Store logic for Barter Transaction History & Implement DELETE for wishlist, my book, review, comment (~11.16)
 - 🔧 Today: fix create_dummy_data
@@ -656,9 +719,17 @@
 ### 👤 임수호
 - ✅ Yesterday: finish bartering request, implement bartering approval
 - 🔧 Today: ready for alignment team meeting
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Debugging onboarding survey front
+- 🔧 Today: Onboarding survey backend 초기 코드 구현
+- ⚠ Blockers: 
 
 ## Date: 2025-11-15
+### 👤 김성민
+✅ Yesterday: Prompt tuning results recorded and docs drafted.
+🔧 Today: Clean up remaining TODOs in the pipeline, run the full regression/eval suite, and package the PR for `feat/backend/external-book-api`.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: fix create_dummy_data
 - 🔧 Today: hard align frontend - backend
@@ -666,9 +737,17 @@
 ### 👤 임수호
 - ✅ Yesterday: ready for alignment team meeting
 - 🔧 Today: team meeting for FE/BE alignment
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Onboarding survey backend 초기 코드 구현
+- 🔧 Today:  Align: Integrate backend API with frontend functionality and resolve integration/alignment errors (onboarding survey, add book review field)
+- ⚠ Blockers: 
 
 ## Date: 2025-11-16
+### 👤 김성민
+✅ Yesterday: Pipeline TODOs cleared, evaluations green, PR opened.
+🔧 Today: Address reviewer notes, capture the RF→LLM release summary, and prep the tag once approvals land.
+⚠ Blockers: .
 ### 👤 방명호
 - ✅ Yesterday: hard align frontend - backend
 - 🔧 Today: hard align frontend - backend
@@ -676,4 +755,8 @@
 ### 👤 임수호
 - ✅ Yesterday: team meeting for FE/BE alignment
 - 🔧 Today: finish alignment, fix testing, edit documents
-- ⚠ Blockers: prepare midterm
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Align: Integrate backend API with frontend functionality
+- 🔧 Today:  Implementing comment feature
+- ⚠ Blockers: 
