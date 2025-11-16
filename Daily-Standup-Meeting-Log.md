@@ -675,5 +675,5 @@
 - ⚠ Blockers: .
 ### 👤 임수호
 - ✅ Yesterday: team meeting for FE/BE alignment
-- 🔧 Today: finish alignment, fix testing
+- 🔧 Today: finish alignment, fix testing, edit documents
 - ⚠ Blockers: prepare midterm
