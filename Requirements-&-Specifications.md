@@ -132,7 +132,7 @@ The detailed UI/UX design, including wireframes, mockups, and user flow diagrams
 **Figma Link**: [TEAM10 UI/UX Design](https://www.figma.com/design/zVqssDnjTZyszQJbfSClTT/TEAM10?node-id=0-1&t=ctCP6O4qol6z5Qyg-1)
 
 **UI Overview**:
-![TEAM10 UI Overview](https://github.com/user-attachments/assets/33323541-a435-4fe3-b0ac-3e9084dc6761)
+![TEAM10 UI Overview](https://github.com/user-attachments/assets/d226b2fa-f156-4c53-89b3-c89b7c7dcc13)
 
 ---
 **End of Document**
