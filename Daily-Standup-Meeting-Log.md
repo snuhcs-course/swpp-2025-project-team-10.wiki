@@ -864,3 +864,87 @@
 ✅ Yesterday: Verified readiness for explore redeploy.  
 🔧 Today: Finalize SSM-based deploy workflow messaging, confirm SSM connectivity, and recap next steps for auto-deploy via dev pushes.  
 ⚠ Blockers: Waiting on secrets + merge for full automation.
+
+## Date: 2025.11.17
+### 👤 방명호
+- ✅ Yesterday: hard align frontend - backend
+- 🔧 Today: .
+- ⚠ Blockers: 시험공부
+
+## Date: 2025.11.18
+### 👤 방명호
+- ✅ Yesterday: .
+- 🔧 Today: .
+- ⚠ Blockers: 시험공부
+
+## Date: 2025.11.19
+### 👤 방명호
+- ✅ Yesterday: .
+- 🔧 Today: fix dummy data
+- ⚠ Blockers: .
+
+## Date: 2025.11.20
+### 👤 방명호
+- ✅ Yesterday: fix dummy data
+- 🔧 Today: team meeting 
+- ⚠ Blockers: .
+
+## Date: 2025.11.21
+### 👤 방명호
+- ✅ Yesterday: team meeting
+- 🔧 Today: Fix : Onboarding survey backend
+- ⚠ Blockers: .
+
+## Date: 2025.11.22
+### 👤 방명호
+- ✅ Yesterday: Fix : Onboarding survey backend
+- 🔧 Today: Add AI book recommendation endpoint at backend
+- ⚠ Blockers: .
+
+## Date: 2025.11.23
+### 👤 방명호
+- ✅ Yesterday: Add AI book recommendation endpoint at backend
+- 🔧 Today: Add AI book recommendation endpoint at backend
+- ⚠ Blockers: .
+
+## Date: 2025.11.24
+### 👤 방명호
+- ✅ Yesterday: Add AI book recommendation endpoint at backend
+- 🔧 Today: Fix AI endpoint
+- ⚠ Blockers: .
+
+## Date: 2025.11.25
+### 👤 방명호
+- ✅ Yesterday: Fix AI endpoint
+- 🔧 Today: Fix AI endpoint & Add Email notification after Barter completed
+- ⚠ Blockers: .
+
+## Date: 2025.11.26
+### 👤 방명호
+- ✅ Yesterday: Fix AI endpoint & Add Email notification after Barter completed
+- 🔧 Today: Test post notification at backend before frontend implementation
+- ⚠ Blockers: .
+
+## Date: 2025.11.27
+### 👤 방명호
+- ✅ Yesterday: Test post notification at backend before frontend implementation
+- 🔧 Today: Align: minor issues of onboarding survey at backend
+- ⚠ Blockers: .
+
+## Date: 2025.11.28
+### 👤 방명호
+- ✅ Yesterday: Align: minor issues of onboarding survey at backend
+- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- ⚠ Blockers: .
+
+## Date: 2025.11.29
+### 👤 방명호
+- ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- ⚠ Blockers: .
+
+## Date: 2025.11.30
+### 👤 방명호
+- ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- 🔧 Today: .
+- ⚠ Blockers: .
