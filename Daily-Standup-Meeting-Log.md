@@ -948,3 +948,87 @@
 - ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
 - 🔧 Today: .
 - ⚠ Blockers: .
+
+## Date: 2025.11.17
+### 👤 임수호
+- ✅ Yesterday: iter4
+- 🔧 Today: Start implementing end to end bartering
+- ⚠ Blockers: .
+
+## Date: 2025.11.18
+### 👤 임수호
+- ✅ Yesterday: Start implementing end to end bartering
+- 🔧 Today: Add Detail book page to approve or request bartering book
+- ⚠ Blockers: .
+
+## Date: 2025.11.19
+### 👤 임수호
+- ✅ Yesterday: Add Detail book page to approve or request bartering book
+- 🔧 Today: finish notification to approve logic
+- ⚠ Blockers: .
+
+## Date: 2025.11.20
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: Align: team meeting and write test codes
+- ⚠ Blockers: .
+
+## Date: 2025.11.21
+### 👤 임수호
+- ✅ Yesterday: team meeting 
+- 🔧 Today: Debugging for backend align
+- ⚠ Blockers: .
+
+## Date: 2025.11.22
+### 👤 임수호
+- ✅ Yesterday: Debugging for backend align
+- 🔧 Today: other class assignment
+- ⚠ Blockers: .
+
+## Date: 2025.11.23
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: fix search logic and refine search UI
+- ⚠ Blockers: .
+
+## Date: 2025.11.24
+### 👤 임수호
+- ✅ Yesterday: fix search logic and refine search UI
+- 🔧 Today: add search observe and recommend keyword
+- ⚠ Blockers: .
+
+## Date: 2025.11.25
+### 👤 임수호
+- ✅ Yesterday:  add search observe and recommend keyword
+- 🔧 Today: fix notify, barter model and add bartering notification to requester
+- ⚠ Blockers: .
+
+## Date: 2025.11.26
+### 👤 임수호
+- ✅ Yesterday:  fix notify, barter model and add bartering notification to requester
+- 🔧 Today: align preference and user profile page with wishlist
+- ⚠ Blockers: .
+
+## Date: 2025.11.27
+### 👤 임수호
+- ✅ Yesterday: align preference and user profile page with wishlist
+- 🔧 Today: connect review with owned book by search
+- ⚠ Blockers: .
+
+## Date: 2025.11.28
+### 👤 임수호
+- ✅ Yesterday: connect review with owned book by search
+- 🔧 Today: align add book with publication information
+- ⚠ Blockers: .
+
+## Date: 2025.11.29
+### 👤 임수호
+- ✅ Yesterday: align add book with publication information
+- �� Today: add refresh, local based post, fix book detail
+- ⚠ Blockers: .
+
+## Date: 2025.11.30
+### 👤 임수호
+- ✅ Yesterday: add refresh, local based post, fix book detail
+- 🔧 Today: improve test coverage of fragments
+- ⚠ Blockers: .
