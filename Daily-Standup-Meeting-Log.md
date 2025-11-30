@@ -879,6 +879,10 @@
 - ✅ Yesterday: .
 - 🔧 Today: fix search logic and refine search UI
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Improving onboarding survey UI  
+- ⚠ Blockers: .
 
 ## Date: 2025-11-24
 ### 👤 김성민
@@ -892,6 +896,10 @@
 ### 👤 임수호
 - ✅ Yesterday: fix search logic and refine search UI
 - 🔧 Today: add search observe and recommend keyword
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Fix: wishlist api
 - ⚠ Blockers: .
 
 ## Date: 2025-11-25
@@ -921,6 +929,14 @@
 - ✅ Yesterday:  fix notify, barter model and add bartering notification to requester
 - 🔧 Today: align preference and user profile page with wishlist
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: 
+- 🔧 Today: Test notification & onboarding
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: feat: add post/comment delete and edit functionality.
+- ⚠ Blockers: .
 
 ## Date: 2025-11-27
 ### 👤 김성민
@@ -934,6 +950,10 @@
 ### 👤 임수호
 - ✅ Yesterday: align preference and user profile page with wishlist
 - 🔧 Today: connect review with owned book by search
+- ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Test notification & onboarding 
+- 🔧 Today: Team meetings & UAT sheet prepare
 - ⚠ Blockers: .
 
 ## Date: 2025-11-28
@@ -949,6 +969,10 @@
 - ✅ Yesterday: connect review with owned book by search
 - 🔧 Today: align add book with publication information
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Team meetings & UAT sheet prepare
+- 🔧 Today: Social Login & Signup Debugging
+- ⚠ Blockers: .
 
 ## Date: 2025-11-29
 ### 👤 김성민
@@ -963,6 +987,14 @@
 - ✅ Yesterday: align add book with publication information
 - 🔧 Today: add refresh, local based post, fix book detail
 - ⚠ Blockers: .
+### 👤 너밍에르뎅
+- ✅ Yesterday: Social Login & Signup Debugging
+- 🔧 Today: Onboarding survey frontend backend logic fix, feature comment implementing
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: 
+- 🔧 Today: Start debugging "add book".
+- ⚠ Blockers: .
 
 ## Date: 2025-11-30
 ### 👤 김성민
@@ -976,4 +1008,8 @@
 ### 👤 임수호
 - ✅ Yesterday: add refresh, local based post, fix book detail
 - 🔧 Today: improve test coverage of fragments
+- ⚠ Blockers: .
+### 👤 바트오르식
+- ✅ Yesterday: start debugging "add book".
+- 🔧 Today: Finish the debugging of “add book”. Also fix book review.
 - ⚠ Blockers: .
