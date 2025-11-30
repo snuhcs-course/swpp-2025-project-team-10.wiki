@@ -786,248 +786,192 @@
 ✅ Yesterday: RF→LLM translator landed and pipeline PR opened.  
 🔧 Today: Align backend explore API with frontend expectations and start drafting scoring logic for recommendations.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: hard align frontend - backend
+- 🔧 Today: .
+- ⚠ Blockers: 시험공부
+### 👤 임수호
+- ✅ Yesterday: iter4
+- 🔧 Today: Start implementing end to end bartering
+- ⚠ Blockers: .
 
 ## Date: 2025-11-18
 ### 👤 김성민
 ✅ Yesterday: Explored explore endpoint shape and began scorer draft.  
 🔧 Today: Implement taste/genre/author scoring for explore, add `/explore/recommendations/`, and write recommender + endpoint tests.  
 ⚠ Blockers: Coverage adjustments pending.
+### 👤 방명호
+- ✅ Yesterday: .
+- 🔧 Today: .
+- ⚠ Blockers: 시험공부
+### 👤 임수호
+- ✅ Yesterday: Start implementing end to end bartering
+- 🔧 Today: Add Detail book page to approve or request bartering book
+- ⚠ Blockers: .
 
 ## Date: 2025-11-19
 ### 👤 김성민
 ✅ Yesterday: Explore recommender scoring + tests in place; endpoint returns flat list.  
 🔧 Today: Add API coverage for book detail/list flows; fix notification read route (UUID) with serializer tests; tune coverage config.  
 ⚠ Blockers: Coverage scope decisions.
+### 👤 방명호
+- ✅ Yesterday: .
+- 🔧 Today: fix dummy data
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: Add Detail book page to approve or request bartering book
+- 🔧 Today: finish notification to approve logic
+- ⚠ Blockers: .
 
 ## Date: 2025-11-20
 ### 👤 김성민
 ✅ Yesterday: Notification/book API tests added; coverage config updated.  
 🔧 Today: Re-include previously omitted modules in coverage and plan additional tests to raise scores.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: fix dummy data
+- 🔧 Today: team meeting 
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: Align: team meeting and write test codes
+- ⚠ Blockers: .
 
 ## Date: 2025-11-21
 ### 👤 김성민
 ✅ Yesterday: Coverage scope reset; identified low-coverage modules.  
 🔧 Today: Prep backend for AWS deployment (env/DB defaults) and verify explore recommendations on local Postgres.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: team meeting
+- 🔧 Today: Fix : Onboarding survey backend
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: team meeting 
+- 🔧 Today: Debugging for backend align
+- ⚠ Blockers: .
 
 ## Date: 2025-11-22
 ### 👤 김성민
 ✅ Yesterday: AWS prep completed.  
 🔧 Today: Provision RDS + EC2, deploy backend on dev branch, fix logging path, migrate/collectstatic, and seed dummy data.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: Fix : Onboarding survey backend
+- 🔧 Today: Add AI book recommendation endpoint at backend
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: Debugging for backend align
+- 🔧 Today: other class assignment
+- ⚠ Blockers: .
 
 ## Date: 2025-11-23
 ### 👤 김성민
 ✅ Yesterday: Backend running on EC2/RDS; dummy data loaded.  
 🔧 Today: Verify explore API via curl/JWT; note stub still returns empty list and `/explore/recommendations/` missing on deployed branch; plan redeploy.  
 ⚠ Blockers: Need branch with updated explore logic deployed.
+### 👤 방명호
+- ✅ Yesterday: Add AI book recommendation endpoint at backend
+- 🔧 Today: Add AI book recommendation endpoint at backend
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: .
+- 🔧 Today: fix search logic and refine search UI
+- ⚠ Blockers: .
 
 ## Date: 2025-11-24
 ### 👤 김성민
 ✅ Yesterday: Identified missing explore route on server.  
 🔧 Today: Switch EC2 access to SSM (IAM role, SSM agent), close SSH ingress, and document SSM usage for the team.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: Add AI book recommendation endpoint at backend
+- 🔧 Today: Fix AI endpoint
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: fix search logic and refine search UI
+- 🔧 Today: add search observe and recommend keyword
+- ⚠ Blockers: .
 
 ## Date: 2025-11-25
 ### 👤 김성민
 ✅ Yesterday: SSM enabled and SSH closed.  
 🔧 Today: Add GitHub Actions SSM deploy workflow for dev (git pull, uv sync, migrate, collectstatic, restart).  
 ⚠ Blockers: Requires repo secrets (AWS creds, region, SSM instance ID).
+### 👤 방명호
+- ✅ Yesterday: Fix AI endpoint
+- 🔧 Today: Fix AI endpoint & Add Email notification after Barter completed
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday:  add search observe and recommend keyword
+- 🔧 Today: fix notify, barter model and add bartering notification to requester
+- ⚠ Blockers: .
 
 ## Date: 2025-11-26
 ### 👤 김성민
 ✅ Yesterday: Deploy workflow committed and pushed.  
 🔧 Today: Test SSM RunCommand (uptime check) and confirm automation path; prep instructions for secrets setup.  
 ⚠ Blockers: Need secrets configured in GitHub.
+### 👤 방명호
+- ✅ Yesterday: Fix AI endpoint & Add Email notification after Barter completed
+- 🔧 Today: Test post notification at backend before frontend implementation
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday:  fix notify, barter model and add bartering notification to requester
+- 🔧 Today: align preference and user profile page with wishlist
+- ⚠ Blockers: .
 
 ## Date: 2025-11-27
 ### 👤 김성민
 ✅ Yesterday: SSM command validated.  
 🔧 Today: Re-verify explore responses on EC2 (still stubbed); coordinate redeploy once updated branch is merged.  
 ⚠ Blockers: Awaiting redeploy of explore changes.
+### 👤 방명호
+- ✅ Yesterday: Test post notification at backend before frontend implementation
+- 🔧 Today: Align: minor issues of onboarding survey at backend
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: align preference and user profile page with wishlist
+- 🔧 Today: connect review with owned book by search
+- ⚠ Blockers: .
 
 ## Date: 2025-11-28
 ### 👤 김성민
 ✅ Yesterday: Explored deploy readiness.  
 🔧 Today: Draft teammate announcement for SSM-only access and manual steps until auto-deploy secrets are added.  
 ⚠ Blockers: Secrets still missing.
+### 👤 방명호
+- ✅ Yesterday: Align: minor issues of onboarding survey at backend
+- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: connect review with owned book by search
+- 🔧 Today: align add book with publication information
+- ⚠ Blockers: .
 
 ## Date: 2025-11-29
 ### 👤 김성민
 ✅ Yesterday: Comms drafted for SSM access and deploy workflow.  
 🔧 Today: Review PR and branch state for explore alignment before triggering deployment; confirm RDS data health.  
 ⚠ Blockers: None.
+### 👤 방명호
+- ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
+- ⚠ Blockers: .
+### 👤 임수호
+- ✅ Yesterday: align add book with publication information
+- 🔧 Today: add refresh, local based post, fix book detail
+- ⚠ Blockers: .
 
 ## Date: 2025-11-30
 ### 👤 김성민
 ✅ Yesterday: Verified readiness for explore redeploy.  
 🔧 Today: Finalize SSM-based deploy workflow messaging, confirm SSM connectivity, and recap next steps for auto-deploy via dev pushes.  
 ⚠ Blockers: Waiting on secrets + merge for full automation.
-
-## Date: 2025.11.17
-### 👤 방명호
-- ✅ Yesterday: hard align frontend - backend
-- 🔧 Today: .
-- ⚠ Blockers: 시험공부
-
-## Date: 2025.11.18
-### 👤 방명호
-- ✅ Yesterday: .
-- 🔧 Today: .
-- ⚠ Blockers: 시험공부
-
-## Date: 2025.11.19
-### 👤 방명호
-- ✅ Yesterday: .
-- 🔧 Today: fix dummy data
-- ⚠ Blockers: .
-
-## Date: 2025.11.20
-### 👤 방명호
-- ✅ Yesterday: fix dummy data
-- 🔧 Today: team meeting 
-- ⚠ Blockers: .
-
-## Date: 2025.11.21
-### 👤 방명호
-- ✅ Yesterday: team meeting
-- 🔧 Today: Fix : Onboarding survey backend
-- ⚠ Blockers: .
-
-## Date: 2025.11.22
-### 👤 방명호
-- ✅ Yesterday: Fix : Onboarding survey backend
-- 🔧 Today: Add AI book recommendation endpoint at backend
-- ⚠ Blockers: .
-
-## Date: 2025.11.23
-### 👤 방명호
-- ✅ Yesterday: Add AI book recommendation endpoint at backend
-- 🔧 Today: Add AI book recommendation endpoint at backend
-- ⚠ Blockers: .
-
-## Date: 2025.11.24
-### 👤 방명호
-- ✅ Yesterday: Add AI book recommendation endpoint at backend
-- 🔧 Today: Fix AI endpoint
-- ⚠ Blockers: .
-
-## Date: 2025.11.25
-### 👤 방명호
-- ✅ Yesterday: Fix AI endpoint
-- 🔧 Today: Fix AI endpoint & Add Email notification after Barter completed
-- ⚠ Blockers: .
-
-## Date: 2025.11.26
-### 👤 방명호
-- ✅ Yesterday: Fix AI endpoint & Add Email notification after Barter completed
-- 🔧 Today: Test post notification at backend before frontend implementation
-- ⚠ Blockers: .
-
-## Date: 2025.11.27
-### 👤 방명호
-- ✅ Yesterday: Test post notification at backend before frontend implementation
-- 🔧 Today: Align: minor issues of onboarding survey at backend
-- ⚠ Blockers: .
-
-## Date: 2025.11.28
-### 👤 방명호
-- ✅ Yesterday: Align: minor issues of onboarding survey at backend
-- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
-- ⚠ Blockers: .
-
-## Date: 2025.11.29
-### 👤 방명호
-- ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
-- 🔧 Today: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
-- ⚠ Blockers: .
-
-## Date: 2025.11.30
 ### 👤 방명호
 - ✅ Yesterday: Improve dummy data : Add dummy reviews, books, authors, book notes, author notes
 - 🔧 Today: .
 - ⚠ Blockers: .
-
-## Date: 2025.11.17
-### 👤 임수호
-- ✅ Yesterday: iter4
-- 🔧 Today: Start implementing end to end bartering
-- ⚠ Blockers: .
-
-## Date: 2025.11.18
-### 👤 임수호
-- ✅ Yesterday: Start implementing end to end bartering
-- 🔧 Today: Add Detail book page to approve or request bartering book
-- ⚠ Blockers: .
-
-## Date: 2025.11.19
-### 👤 임수호
-- ✅ Yesterday: Add Detail book page to approve or request bartering book
-- 🔧 Today: finish notification to approve logic
-- ⚠ Blockers: .
-
-## Date: 2025.11.20
-### 👤 임수호
-- ✅ Yesterday: .
-- 🔧 Today: Align: team meeting and write test codes
-- ⚠ Blockers: .
-
-## Date: 2025.11.21
-### 👤 임수호
-- ✅ Yesterday: team meeting 
-- 🔧 Today: Debugging for backend align
-- ⚠ Blockers: .
-
-## Date: 2025.11.22
-### 👤 임수호
-- ✅ Yesterday: Debugging for backend align
-- 🔧 Today: other class assignment
-- ⚠ Blockers: .
-
-## Date: 2025.11.23
-### 👤 임수호
-- ✅ Yesterday: .
-- 🔧 Today: fix search logic and refine search UI
-- ⚠ Blockers: .
-
-## Date: 2025.11.24
-### 👤 임수호
-- ✅ Yesterday: fix search logic and refine search UI
-- 🔧 Today: add search observe and recommend keyword
-- ⚠ Blockers: .
-
-## Date: 2025.11.25
-### 👤 임수호
-- ✅ Yesterday:  add search observe and recommend keyword
-- 🔧 Today: fix notify, barter model and add bartering notification to requester
-- ⚠ Blockers: .
-
-## Date: 2025.11.26
-### 👤 임수호
-- ✅ Yesterday:  fix notify, barter model and add bartering notification to requester
-- 🔧 Today: align preference and user profile page with wishlist
-- ⚠ Blockers: .
-
-## Date: 2025.11.27
-### 👤 임수호
-- ✅ Yesterday: align preference and user profile page with wishlist
-- 🔧 Today: connect review with owned book by search
-- ⚠ Blockers: .
-
-## Date: 2025.11.28
-### 👤 임수호
-- ✅ Yesterday: connect review with owned book by search
-- 🔧 Today: align add book with publication information
-- ⚠ Blockers: .
-
-## Date: 2025.11.29
-### 👤 임수호
-- ✅ Yesterday: align add book with publication information
-- �� Today: add refresh, local based post, fix book detail
-- ⚠ Blockers: .
-
-## Date: 2025.11.30
 ### 👤 임수호
 - ✅ Yesterday: add refresh, local based post, fix book detail
 - 🔧 Today: improve test coverage of fragments
