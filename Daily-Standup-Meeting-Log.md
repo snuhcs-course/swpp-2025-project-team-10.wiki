@@ -780,3 +780,87 @@
 - ✅ Yesterday: Align: Integrate backend API with frontend functionality and resolve integration/alignment errors (onboarding survey, add book review field)
 - 🔧 Today: Debugging for add book and book detail
 - ⚠ Blockers: .
+
+## Date: 2025-11-17
+### 👤 김성민
+✅ Yesterday: RF→LLM translator landed and pipeline PR opened.  
+🔧 Today: Align backend explore API with frontend expectations and start drafting scoring logic for recommendations.  
+⚠ Blockers: None.
+
+## Date: 2025-11-18
+### 👤 김성민
+✅ Yesterday: Explored explore endpoint shape and began scorer draft.  
+🔧 Today: Implement taste/genre/author scoring for explore, add `/explore/recommendations/`, and write recommender + endpoint tests.  
+⚠ Blockers: Coverage adjustments pending.
+
+## Date: 2025-11-19
+### 👤 김성민
+✅ Yesterday: Explore recommender scoring + tests in place; endpoint returns flat list.  
+🔧 Today: Add API coverage for book detail/list flows; fix notification read route (UUID) with serializer tests; tune coverage config.  
+⚠ Blockers: Coverage scope decisions.
+
+## Date: 2025-11-20
+### 👤 김성민
+✅ Yesterday: Notification/book API tests added; coverage config updated.  
+🔧 Today: Re-include previously omitted modules in coverage and plan additional tests to raise scores.  
+⚠ Blockers: None.
+
+## Date: 2025-11-21
+### 👤 김성민
+✅ Yesterday: Coverage scope reset; identified low-coverage modules.  
+🔧 Today: Prep backend for AWS deployment (env/DB defaults) and verify explore recommendations on local Postgres.  
+⚠ Blockers: None.
+
+## Date: 2025-11-22
+### 👤 김성민
+✅ Yesterday: AWS prep completed.  
+🔧 Today: Provision RDS + EC2, deploy backend on dev branch, fix logging path, migrate/collectstatic, and seed dummy data.  
+⚠ Blockers: None.
+
+## Date: 2025-11-23
+### 👤 김성민
+✅ Yesterday: Backend running on EC2/RDS; dummy data loaded.  
+🔧 Today: Verify explore API via curl/JWT; note stub still returns empty list and `/explore/recommendations/` missing on deployed branch; plan redeploy.  
+⚠ Blockers: Need branch with updated explore logic deployed.
+
+## Date: 2025-11-24
+### 👤 김성민
+✅ Yesterday: Identified missing explore route on server.  
+🔧 Today: Switch EC2 access to SSM (IAM role, SSM agent), close SSH ingress, and document SSM usage for the team.  
+⚠ Blockers: None.
+
+## Date: 2025-11-25
+### 👤 김성민
+✅ Yesterday: SSM enabled and SSH closed.  
+🔧 Today: Add GitHub Actions SSM deploy workflow for dev (git pull, uv sync, migrate, collectstatic, restart).  
+⚠ Blockers: Requires repo secrets (AWS creds, region, SSM instance ID).
+
+## Date: 2025-11-26
+### 👤 김성민
+✅ Yesterday: Deploy workflow committed and pushed.  
+🔧 Today: Test SSM RunCommand (uptime check) and confirm automation path; prep instructions for secrets setup.  
+⚠ Blockers: Need secrets configured in GitHub.
+
+## Date: 2025-11-27
+### 👤 김성민
+✅ Yesterday: SSM command validated.  
+🔧 Today: Re-verify explore responses on EC2 (still stubbed); coordinate redeploy once updated branch is merged.  
+⚠ Blockers: Awaiting redeploy of explore changes.
+
+## Date: 2025-11-28
+### 👤 김성민
+✅ Yesterday: Explored deploy readiness.  
+🔧 Today: Draft teammate announcement for SSM-only access and manual steps until auto-deploy secrets are added.  
+⚠ Blockers: Secrets still missing.
+
+## Date: 2025-11-29
+### 👤 김성민
+✅ Yesterday: Comms drafted for SSM access and deploy workflow.  
+🔧 Today: Review PR and branch state for explore alignment before triggering deployment; confirm RDS data health.  
+⚠ Blockers: None.
+
+## Date: 2025-11-30
+### 👤 김성민
+✅ Yesterday: Verified readiness for explore redeploy.  
+🔧 Today: Finalize SSM-based deploy workflow messaging, confirm SSM connectivity, and recap next steps for auto-deploy via dev pushes.  
+⚠ Blockers: Waiting on secrets + merge for full automation.
