@@ -11,6 +11,7 @@
 | 1.0     | 2025-10-03           | initial                                  |
 | 2.0     | 2025-10-19           | Iteration 2 update( features & UI refine)|
 | 3.0     | 2025-11-16           | Iteration 4 update                       |
+| 4.0     | 2025-11-30           | Iteration 5 update (AI barter + explore, onboarding + notifications) |
 
 ---
 ## Iteration 2 Changes (Snapshot)
@@ -18,6 +19,16 @@
 - Connected **User Information Backend** – user profile and account data now fetched and updated through API.  
 - Implemented **Book Review Posting** – users can create and submit reviews successfully.  
 - Completed **Home Feed Frontend** – main feed UI shows book cards and updates correctly.
+
+---
+
+## Iteration 5 Changes (Snapshot)
+
+- **Taste Onboarding wired** – seven-step genre/author/book survey persists to `UserTaste` and flags `has_initial_taste` for personalization.  
+- **AI-assisted Barter** – barter creation auto-selects up to 3 of the requester’s available books (remote AI or fallback) and stores reasons/messages; recipient accepts one to swap ownership.  
+- **Explore Recommendations** – `/explore/recommendations/` surfaces AI-ranked available books excluding the user’s own library.  
+- **Notifications & Social hooks** – follow, post-like, comment, wishlist, and barter events emit in-app notifications; home feed supports like/comment.  
+- **Library/Wishlist alignment** – book search, wishlist toggles, and reading status endpoints are live; profile shows favorite genres and trade locations.
 
 ---
 
@@ -66,49 +77,49 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
 
 ### 4.1 User Stories
 
-This section details the project's core functionalities through user stories in the Connextra format.
+This section details the project's core functionalities through user stories in the Connextra format, aligned with the current implementation.
 
-**1. Recording Reading History**
-* **As an** avid reader, **I want to** easily record my reading history and personal notes, **so that** I can keep a digital log of my literary journey and showcase my collection to others.
+**1. Completing Taste Onboarding**
+* **As a** new user, **I want to** submit my favorite genres/authors/books during onboarding, **so that** recommendations and barter suggestions are relevant.
 * **Acceptance Criteria:**
-    * **Given** I am on the "My Library" page,
-    * **When** I press the "Add Book" button and search for a title,
-    * **Then** the book is added to my virtual bookshelf with options to add personal notes or a review.
+    * **Given** I finish the onboarding survey,
+    * **When** I submit my selections,
+    * **Then** the server saves them to my profile and marks `has_initial_taste` as true.
 
-**2. Requesting a Book Exchange**
-* **As a** community-oriented reader, **I want to** request a book exchange with a nearby user who has a book I want, **so that** I can acquire a new book while connecting with someone from my local community.
+**2. Recording Reading History**
+* **As an** avid reader, **I want to** log my reading status and notes per owned book, **so that** I can track progress and keep personal feedback.
 * **Acceptance Criteria:**
-    * **Given** I have found a book I want on another user's shelf,
-    * **When** I press the "Request Exchange" button and select a book from my own collection to offer,
-    * **Then** the book owner receives a notification with my exchange request.
+    * **Given** I select a book in my library,
+    * **When** I set status, pages read, or notes,
+    * **Then** the change is stored and appears in my reading list.
 
-**3. Receiving Personalized Recommendations**
-* **As a** novice reader, **I want to** receive personalized book recommendations based on my registered interests, **so that** I can easily discover new books that I am likely to enjoy.
+**3. Requesting a Book Exchange**
+* **As a** user who found a book I want, **I want to** send a barter request with candidate books the system suggests, **so that** the owner can pick the best swap.
 * **Acceptance Criteria:**
-    * **Given** I have completed the onboarding process by selecting my interests,
-    * **When** I navigate to the home screen,
-    * **Then** I see a "Recommended for You" section populated with book suggestions tailored to my profile.
+    * **Given** I tap “Request Exchange” on another user’s book or post,
+    * **When** I confirm the request,
+    * **Then** up to 3 of my available books are proposed (AI first, random fallback) and the owner receives a notification.
 
-**4. Finding Nearby Exchange Partners**
-* **As a** user looking for a convenient exchange, **I want to** see potential exchange partners ranked by their proximity to me, **so that** I can arrange an easy and quick in-person book swap.
+**4. Approving and Completing an Exchange**
+* **As a** recipient of a barter request, **I want to** review the proposed books and accept one, **so that** ownership swaps automatically and both sides are notified.
 * **Acceptance Criteria:**
-    * **Given** I am viewing the list of users who own a specific book,
-    * **When** I enable location-based sorting,
-    * **Then** the list is re-ordered to show the closest users first.
+    * **Given** I open the barter approval screen,
+    * **When** I accept one offered book,
+    * **Then** both book statuses change to `traded`, non-selected offers are released, and notifications go to both users.
 
-**5. Discovering Books Through Others' Reviews**
-* **As a** reader, **I want to** browse other users' book reviews and notes, **so that** I can discover new perspectives and get inspiration for my next read.
+**5. Receiving Personalized Recommendations**
+* **As a** user browsing for ideas, **I want to** see AI-curated books I don’t own, **so that** I can discover barterable titles nearby.
 * **Acceptance Criteria:**
-    * **Given** I am viewing the details of a specific book,
-    * **When** I scroll down to the "Reviews from other readers" section,
-    * **Then** I can see a list of reviews for that book, including user ratings and their written notes.
+    * **Given** I open the Explore tab,
+    * **When** recommendations load,
+    * **Then** I see available books (excluding mine) ranked by taste/genre match with owner info and cover images.
 
 ---
 
 ## 5. Non-functional Requirements
 
 ### 5.1 Performance & Latency
-* AI-powered recommendations and user match scores must be calculated and displayed within **3 seconds**.
+* AI-powered recommendations and user match scores must be calculated and displayed within **3 seconds** (fallback to heuristic list if remote AI is unavailable).
 * Infinite scrolling through book lists or user profiles must load additional content seamlessly with a maximum delay of **1 second**.
 * Book cover images should utilize lazy loading, initially displaying a placeholder to reduce initial load times and improve perceived performance.
 
@@ -118,6 +129,7 @@ This section details the project's core functionalities through user stories in 
 
 ### 5.3 Security
 * All user data, especially personal information (profiles, reading history) and location data, must be securely stored and transmitted over encrypted channels (HTTPS) to protect user privacy.
+* Social logins (Google/Kakao) must verify provider tokens server-side before issuing JWTs.
 
 ### 5.4 Reliability & Network Handling
 * The application must handle unstable or slow network connections gracefully by providing clear visual feedback, such as loading indicators or shimmer effects, during data retrieval.

@@ -12,6 +12,7 @@
 | 2.0     | 2025-10-19  |Iteration 2 update (user info API, review posting, home feed UI) |
 | 3.0     | 2025-11-2   |Iteration 3 update (testing and ci/cd pr check on github) |
 | 4.0     | 2025-11-16  |Iteration 4 update (testing coverage)|
+| 5.0     | 2025-11-30  |Iteration 5 update (AI-assisted barter & explore, onboarding wiring, notifications) |
 
 ---
 
@@ -24,6 +25,15 @@
 5. [Development Workflow](#5-development-workflow)
 6. [API Architecture](#6-api-architecture)
 7. [Testing Plan](#7-testing-plan)
+
+---
+
+### Iteration 5 Highlights
+- Taste onboarding (7-step genre/author/book survey) persisted to `UserTaste` with `has_initial_taste` flag.
+- AI-assisted barter creation proposes up to 3 tradeable books (remote API with fallback) and stores reasons/messages.
+- Explore tab served by `/explore/recommendations/` to surface AI-ranked, available books the user does not own.
+- Home feed supports create/like/comment plus wishlist/barter actions; notifications emitted for follows, likes, comments, wishlists, and barter events.
+- Library endpoints cover book search, wishlist toggles, reading status, barter availability, and nearby owners.
 
 ---
 
@@ -100,25 +110,22 @@ graph TB
 ### 1.2 Technology Stack
 
 **Backend**:
-- Django 5.2+ with Django REST Framework
-- PostgreSQL (Production) / SQLite (Development)
-- Redis for caching and sessions
-- Celery for async tasks
-- Django Channels for WebSocket support
+- Python 3.11 with Django 5.2.7 + Django REST Framework
+- JWT auth via djoser/simplejwt, Google & Kakao social login, password reset, and onboarding taste flows
+- SQLite for development; PostgreSQL targeted for staging/production
+- AI integration module (local + optional remote FastAPI) powering barter and explore recommendations
+- Celery/Redis available for async tasks and caching (optional in local dev)
 
 **Frontend**:
-- Kotlin 1.9+
-- Android SDK (API 21+)
-- Jetpack Compose for UI
-- Retrofit for API communication
-- Room for local database
-- Hilt for dependency injection
+- Kotlin 2.0, Android SDK 36 (min 26)
+- Fragment + ViewBinding UI with Navigation Component; Hilt for DI; Retrofit + OkHttp networking; Glide/Coil for images
+- Google Sign-In & Kakao SDK via Credential Manager
+- Feature modules: auth, onboarding, home feed, library/wishlist, book detail, barter approval, explore, notifications
 
 **DevOps**:
-- Docker for containerization
-- GitHub Actions for CI/CD
-- AWS S3 for file storage
-- AWS SES for email notifications
+- GitHub Actions CI (lint/test) with coverage artifacts (`backend/htmlcov/`)
+- Draft SSM-based deploy workflow for dev host; Docker support for container builds
+- Pre-commit hooks (ruff/ktlint) and uv for Python dependency syncing
 
 ---
 
@@ -586,7 +593,7 @@ classDiagram
 The frontend follows the Model-View-ViewModel (MVVM) architectural pattern with the following layers:
 
 - **Model**: Data classes and repository layer
-- **View**: Activities, Fragments, Composables
+- **View**: Activities and Fragments with ViewBinding (Compose optional for future screens)
 - **ViewModel**: Business logic and state management
 
 ### 3.2 User Authentication Module
@@ -858,6 +865,8 @@ classDiagram
 ## 4. Database ER Diagram
 
 ### 4.1 Complete Entity Relationship Diagram
+
+_Implementation note_: the backend stores shared metadata in `BookPublication` and user-owned copies in `BookCopy`; the diagram below keeps a simplified `Book` entity for readability.
 
 ```mermaid
 erDiagram
@@ -1321,48 +1330,29 @@ cd frontend
 ### 6.1 API Endpoint Structure
 
 ```
-/api/v1/
+Base path (no global prefix)
 ├── auth/
-│   ├── signup/              # POST - User registration
-│   ├── login/               # POST - User login
-│   ├── logout/              # POST - User logout
-│   ├── refresh/             # POST - Token refresh
-│   ├── social/              # POST - Social authentication
-│   ├── forgot/              # POST - Password reset request
-│   └── profile/             # GET, PUT, PATCH - User profile
-│
-├── books/
-│   ├── books/               # GET, POST - List/Create books
-│   ├── books/{id}/          # GET, PUT, PATCH, DELETE - Book details
-│   ├── books/{id}/reviews/  # GET, POST - Book reviews
-│   ├── authors/             # GET, POST - Authors
-│   ├── genres/              # GET - Genres
-│   └── search/              # GET - Book search
-│
-├── social/
-│   ├── posts/               # GET, POST - Social posts
-│   ├── posts/{id}/          # GET, PUT, PATCH, DELETE - Post details
-│   ├── posts/{id}/like/     # POST, DELETE - Like/Unlike post
-│   ├── posts/{id}/comments/ # GET, POST - Post comments
-│   ├── feed/                # GET - User activity feed
-│   ├── clubs/               # GET, POST - Book clubs
-│   └── messages/            # GET, POST - Direct messages
-│
-├── barter/
-│   ├── requests/            # GET, POST - Barter requests
-│   ├── requests/{id}/       # GET, PUT, PATCH - Request details
-│   ├── requests/{id}/accept/    # POST - Accept request
-│   ├── requests/{id}/reject/    # POST - Reject request
-│   ├── requests/{id}/counter/   # POST - Counter offer
-│   ├── transactions/        # GET - Barter transactions
-│   ├── transactions/{id}/   # GET - Transaction details
-│   └── ratings/             # GET, POST - Barter ratings
-│
-└── notifications/
-    ├── list/                # GET - User notifications
-    ├── mark-read/           # POST - Mark as read
-    ├── preferences/         # GET, PUT - Notification settings
-    └── unread-count/        # GET - Unread count
+│   ├── login/, signup/, token/refresh/
+│   ├── login/google|kakao/, signup/google|kakao/
+│   ├── forgot/start|verify|reset/
+│   ├── taste/ (GET/POST stepwise), onboarding/submit/
+│   ├── profile/, profile/update/, preferences/
+│   └── social/ (generic provider hook)
+├── accounts/profile/me/ (GET, PUT, PATCH)
+├── users/follow/{userId}/ (POST/DELETE)
+├── library/
+│   ├── reviews/ (+ {userId}/, {id}/like/)
+│   ├── books/ (+ {uuid}/)
+│   ├── books/search/?q=, books/{uuid}/wishlist/, books/{uuid}/toggle-barter/, books/{uuid}/nearby-owners/
+│   ├── wishlist/ (+ {userId}/)
+│   ├── collections/ (+ {id}/)
+│   └── reading-status/ (+ {id}/)
+├── home/ (feed)
+├── posts/create/, posts/{id}/like|comments|barter|wishlist/
+├── barter/requests/create/, requests/{id}/, requests/{id}/accept/{bookId}/, requests/{id}/reject/
+├── explore/recommendations/, ai/barter-context/
+├── notifications/ (+ {id}/read/)
+└── api/schema|docs|redoc (OpenAPI)
 ```
 
 ### 6.2 Authentication Flow
@@ -1401,6 +1391,8 @@ sequenceDiagram
     Auth-->>API: New access token
     API-->>Client: 200 OK + new token
 ```
+
+**Endpoints used**: `auth/login/`, `auth/signup/`, `auth/token/refresh/`, `auth/login|signup/google|kakao/`, `accounts/profile/me/`.
 
 ### 6.3 Barter Request Flow
 
@@ -1460,6 +1452,16 @@ sequenceDiagram
     API->>DB: Update user reputation
     API-->>Recipient: 201 Created
 ```
+
+**Implementation notes**
+- `/barter/requests/create/` auto-picks up to 3 available books from the requester (AI recommendations first, random fallback) and stores `offered_book_ids` plus message snippets.
+- Accepting via `/barter/requests/{id}/accept/{bookId}/` swaps ownership of the selected book and the requested book, marks both `traded`, and restores non-selected offers to `available`.
+- Rejecting restores all book trade statuses; a legacy `/accept/` path sets status to `accepted` without ownership swap when needed for compatibility.
+
+#### Explore Recommendations Flow
+- Endpoint: `GET /explore/recommendations/?limit=10` (JWT required).
+- AIRecommendationService builds context from the user’s taste profile, wishlist, and library; calls remote FastAPI if configured, otherwise ranks local `BookCopy` inventory.
+- Recommendations exclude books owned by the requester and include owner info, cover image URL, and a score used for ordering.
 
 ### 6.4 API Response Format
 
@@ -1563,18 +1565,18 @@ _(Note: This section will be detailed starting from Iteration 3 as per the guide
 
 ### 7.1 Unit Testing & Integration Testing
 
-* **Frameworks:** We plan to use JUnit and Mockito for backend unit testing, and Espresso for Android UI and integration testing.
-* **Coverage Goals:** Our goal is to achieve over 70% test coverage for our business logic in the backend (Models and Services). For the Android client, we will focus on testing critical user flows such as user login, book registration, and the exchange process.
+* **Frameworks:** Django test runner + pytest-style tests for backend; JUnit/MockK for Android unit tests; Espresso for instrumented UI tests.
+* **Coverage Goals:** Target 80%+ on backend modules (auth, books, barter, social) and critical Android flows (auth, onboarding, library, barter approval). Coverage HTML is generated to `backend/htmlcov/`; Android Jacoco to `frontend/app/build/reports/jacoco/`.
 
 ### 7.2 Acceptance Testing
 
 The User Acceptance Test (UAT) will be conducted based on the key user stories defined in the Requirements & Specifications document. The following 5 user stories will be the primary focus for our acceptance tests:
 
-1.  Recording Reading History
-2.  Requesting a Book Exchange
-3.  Receiving Personalized Recommendations
-4.  Finding Nearby Exchange Partners
-5.  Joining a Reading Circle
+1. Completing Taste Onboarding
+2. Recording Reading History
+3. Requesting a Book Exchange (AI-proposed offers)
+4. Approving and Completing an Exchange
+5. Receiving Personalized Recommendations (Explore tab)
 
 
 ---
@@ -1583,9 +1585,9 @@ The User Acceptance Test (UAT) will be conducted based on the key user stories d
 
 ### A. Technology Versions
 
-- **Backend**: Django 5.2+, Python 3.8+
-- **Frontend**: Kotlin 1.9+, Android SDK API 21+
-- **Database**: PostgreSQL 14+ (Production), SQLite 3 (Development)
+- **Backend**: Django 5.2.7, Python 3.11
+- **Frontend**: Kotlin 2.0, Android SDK API 36 (min 26)
+- **Database**: SQLite 3 (Development), PostgreSQL 14+ (Target for staging/prod)
 - **Cache**: Redis 7+
 - **Container**: Docker 24+
 
@@ -1595,18 +1597,20 @@ The User Acceptance Test (UAT) will be conducted based on the key user stories d
 - djangorestframework
 - djangorestframework-simplejwt
 - django-allauth
+- djoser
 - django-cors-headers
+- drf-spectacular
+- django-taggit, pillow
 - celery
 - channels
 - boto3 (AWS S3)
 
 **Frontend**:
-- Jetpack Compose
-- Retrofit
-- Room
+- Retrofit + OkHttp
 - Hilt
-- Coil (Image loading)
-- Navigation Component
+- Navigation Component + ViewBinding
+- Glide/Coil (Image loading)
+- Android Credential Manager, Google ID SDK, Kakao SDK
 
 ### C. Development Tools
 
@@ -1621,4 +1625,3 @@ The User Acceptance Test (UAT) will be conducted based on the key user stories d
 
 
 **End of Document**
-
