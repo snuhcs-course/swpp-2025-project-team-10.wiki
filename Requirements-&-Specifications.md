@@ -61,15 +61,13 @@ Our target customers can be categorized into three main groups:
 
 ## 3. Competitive Landscape
 
-Our primary competitors are traditional second-hand book marketplaces (e.g., Aladin Used Bookstore) and major e-book subscription services (e.g., Millie's Library). "Soro-Soro Library" differentiates itself by focusing on the exchange of **physical books** and fostering **hyper-local community interaction**, rather than monetary transactions or solitary digital reading. Our value lies in connecting readers through shared physical books and insights, facilitated by an intelligent matching system.
+Our primary competitors are traditional second-hand book marketplaces (e.g., Aladin Used Bookstore) and major e-book subscription services (e.g., Millie's Library). "서로서로도서관" differentiates itself by focusing on the exchange of **physical books** and fostering **hyper-local community interaction**, rather than monetary transactions or solitary digital reading. Our value lies in connecting readers through shared physical books and insights, facilitated by an intelligent matching system.
 
 | Feature                          | Aladin Used Bookstore | Millie’s Library | 서로서로 도서관 |
 | -------------------------------- | :-------------------: | :--------------: | :---------------: |
 | Focus on Book Exchange (Bartering) |           X           |        X         |         O         |
 | AI-Powered Personal Recommendation |           X           |        O         |         O         |
-| Community Features (Reading Circles) |           X           |        X         |         O         |
 | Sharing Reading Insights & Notes |           X           |        O         |         O         |
-| Location-Based User Matching   |           X           |        X         |         O         |
 
 ---
 
