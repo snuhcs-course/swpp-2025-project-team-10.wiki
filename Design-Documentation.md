@@ -1624,4 +1624,72 @@ The User Acceptance Test (UAT) will be conducted based on the key user stories d
 ---
 
 
+
+classDiagram
+    direction LR
+
+    %% Classes
+    class ClientView {
+        +create_barter_request()
+    }
+    class AIRecommendationService {
+        <<Facade>>
+        +recommend_books_for_barter() List<Dict>
+        -get_barter_context_data()
+        -_call_remote_barter_recommendations()
+    }
+    class BarterRecommender {
+        <<Subsystem>>
+        +recommend() List<Recommendation>
+    }
+    class RemoteAIAPI {
+        <<Subsystem>>
+        +call_api()
+    }
+
+    %% Relationships
+    ClientView --> AIRecommendationService : calls
+    AIRecommendationService o-- BarterRecommender : uses (Local Strategy)
+    AIRecommendationService o-- RemoteAIAPI : uses (Remote Strategy)
+
+    note for AIRecommendationService "Responsibility:\n1. Manage all strategies (Strategy Pattern)\n2. Handle errors and fallback (Facade)"
+
+
+classDiagram
+    direction LR
+
+    %% Interfaces and Abstract Classes
+    class RecommendationStrategy {
+        <<Interface>>
+        +get_recommendations(Context) List<Dict>
+    }
+
+    %% Concrete Strategies
+    class RemoteStrategy {
+        +get_recommendations()
+    }
+    class LocalStrategy {
+        +get_recommendations()
+    }
+    class FallbackStrategy {
+        +get_recommendations()
+    }
+
+    %% Context
+    class AIRecommendationService {
+        <<Context / Facade>>
+        -current_strategy: RecommendationStrategy
+        +recommend_books_for_barter()
+        +select_strategy(is_available)
+    }
+
+    %% Relationships
+    RemoteStrategy --|> RecommendationStrategy
+    LocalStrategy --|> RecommendationStrategy
+    FallbackStrategy --|> RecommendationStrategy
+
+    AIRecommendationService ..> RecommendationStrategy : selects/uses
+
+    note for AIRecommendationService "The context selects one Concrete Strategy\nbased on availability (e.g., if Remote API fails)."
+
 **End of Document**
