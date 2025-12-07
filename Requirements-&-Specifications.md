@@ -12,6 +12,7 @@
 | 2.0     | 2025-10-19           | Iteration 2 update( features & UI refine)|
 | 3.0     | 2025-11-16           | Iteration 4 update                       |
 | 4.0     | 2025-11-30           | Iteration 5 update (AI barter + explore, onboarding + notifications) |
+| 5.0     | 2025-12-07           | Buffer week update (competitive landscape, user stories) |
 
 ---
 ## Iteration 2 Changes (Snapshot)
