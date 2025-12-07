@@ -1524,8 +1524,7 @@ sequenceDiagram
 ![Frontend coverage](https://github.com/user-attachments/assets/1ecd93c8-5e11-462f-bb97-fd7ba6c8fdc0)
 
 **Backend Test Coverage**:
-
-<img width="372" height="540" alt="backend test coverage" src="https://github.com/user-attachments/assets/7063d463-e307-4844-8fc6-5e9d27518a6d" />
+<img width="372" height="728" alt="Screenshot 2025-12-08 at 02 09 54" src="https://github.com/user-attachments/assets/0f4664c4-5c6a-4257-931b-a7d3b8d98607" />
 
 **Test Execution**:
 
