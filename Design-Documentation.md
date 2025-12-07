@@ -1546,14 +1546,10 @@ python manage.py test books
 
 Frontend:
 ```bash
-# Run unit tests
-./gradlew test
-
-# Run instrumented tests
-./gradlew connectedAndroidTest
+./gradlew clean
 
 # Generate coverage report
-./gradlew jacocoTestReport
+./gradlew koverHtmlReportDebug
 ```
 
 ---
