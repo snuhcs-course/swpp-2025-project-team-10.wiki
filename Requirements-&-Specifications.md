@@ -77,40 +77,40 @@ Our primary competitors are traditional second-hand book marketplaces (e.g., Ala
 
 This section details the project's core functionalities through user stories in the Connextra format, aligned with the current implementation.
 
-**1. Completing Taste Onboarding**
-* **As a** new user, **I want to** submit my favorite genres/authors/books during onboarding, **so that** recommendations and barter suggestions are relevant.
+**1. Recording Reading Taste**
+* **As a** new user, **I want to** select my favorite books, authors, and genres during the initial setup, **so that** I can receive personalized book recommendations that match my taste.
 * **Acceptance Criteria:**
     * **Given** I finish the onboarding survey,
     * **When** I submit my selections,
-    * **Then** the server saves them to my profile and marks `has_initial_taste` as true.
+    * **Then** the server saves them to my profile and marks **`has_initial_taste`** as true.
 
-**2. Recording Reading History**
-* **As an** avid reader, **I want to** log my reading status and notes per owned book, **so that** I can track progress and keep personal feedback.
+**2. Discovering Books Through Others' Reviews**
+* **As a** reader, **I want to** browse other users' book reviews and notes, **so that** I can discover new perspectives and get inspiration for my next read.
+* **Acceptance Criteria:**
+    * **Given** I'm on home feed or another user's library page,
+    * **When** I view their reading notes or reviews,
+    * **Then** I can interact with the review by liking, commenting, and adding the reviewed book to my wishlist.
+
+**3. Recording Reading History**
+* **As an** avid reader, **I want to** easily record my reading history and personal notes, **so that** I can keep a digital log of my literary journey and share my literary insights with the community.
 * **Acceptance Criteria:**
     * **Given** I select a book in my library,
-    * **When** I set status, pages read, or notes,
-    * **Then** the change is stored and appears in my reading list.
+    * **When** I write personal notes and shares my insights about the book,
+    * **Then** the review appears in the community feed.
 
-**3. Requesting a Book Exchange**
-* **As a** user who found a book I want, **I want to** send a barter request with candidate books the system suggests, **so that** the owner can pick the best swap.
+**4. Receiving Personalized Recommendations**
+* **As a** reader, **I want to** receive personalized book recommendations based on my registered taste profile, **so that** I can easily discover new books that I am likely to enjoy.
 * **Acceptance Criteria:**
-    * **Given** I tap “Request Exchange” on another user’s book or post,
-    * **When** I confirm the request,
-    * **Then** up to 3 of my available books are proposed (AI first, random fallback) and the owner receives a notification.
+    * **Given** I open the Explore tab or Bater detail page,
+    * **When** the system loads recommendations,
+    * **Then** I see available books (excluding mine) ranked by my taste profile (initial setup + reading history) with cover images and barter availability status.
 
-**4. Approving and Completing an Exchange**
-* **As a** recipient of a barter request, **I want to** review the proposed books and accept one, **so that** ownership swaps automatically and both sides are notified.
+**5. Requesting a Book Exchange**
+* **As a** reader, **I want to** request a book exchange with a user who has a book I want, **so that** I can acquire a new book.
 * **Acceptance Criteria:**
-    * **Given** I open the barter approval screen,
-    * **When** I accept one offered book,
-    * **Then** both book statuses change to `traded`, non-selected offers are released, and notifications go to both users.
-
-**5. Receiving Personalized Recommendations**
-* **As a** user browsing for ideas, **I want to** see AI-curated books I don’t own, **so that** I can discover barterable titles nearby.
-* **Acceptance Criteria:**
-    * **Given** I open the Explore tab,
-    * **When** recommendations load,
-    * **Then** I see available books (excluding mine) ranked by taste/genre match with owner info and cover images.
+    * **Given** I tap **“Request Exchange”** on another user’s book post,
+    * **When** I submit the request,
+    * **Then** the owner receives a notification, and the system generates a list of my available books (ranked by AI recommendation) as exchange candidates for the owner's review.
 
 ---
 
