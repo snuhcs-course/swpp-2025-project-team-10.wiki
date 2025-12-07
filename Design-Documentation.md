@@ -1521,8 +1521,7 @@ sequenceDiagram
 | **Overall** | **70%** | **20%** | **10%** | **80%+** |
 
 **Frontend Test Coverage**:
-
-<img width="917" height="900" alt="frontend test coverage" src="https://github.com/user-attachments/assets/81168294-5f23-43be-a4f0-930c0904c826" />
+![Frontend coverage](https://github.com/user-attachments/assets/1ecd93c8-5e11-462f-bb97-fd7ba6c8fdc0)
 
 **Backend Test Coverage**:
 
