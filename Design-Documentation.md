@@ -13,6 +13,8 @@
 | 3.0     | 2025-11-2   |Iteration 3 update (testing and ci/cd pr check on github) |
 | 4.0     | 2025-11-16  |Iteration 4 update (testing coverage)|
 | 5.0     | 2025-11-30  |Iteration 5 update (AI-assisted barter & explore, onboarding wiring, notifications) |
+| 6.0     | 2025-12-07           | Buffer week update (Frontend, Backend test coverage) |
+
 
 ---
 
